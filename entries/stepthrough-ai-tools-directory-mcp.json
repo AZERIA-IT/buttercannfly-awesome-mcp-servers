@@ -1,0 +1,23 @@
+{
+  "name": "Stepthrough AI Tools Directory MCP",
+  "url": "https://github.com/rbreen983/stepthrough-mcp",
+  "description": "Remote MCP server (Streamable HTTP, no key) to submit an AI tool to a free, hand-reviewed directory, check listing status, and find launch directories, grants and listing copy for makers.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "directory",
+    "ai-tools",
+    "submission",
+    "marketing"
+  ],
+  "github": "https://github.com/rbreen983/stepthrough-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "rbreen983",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-26",
+  "pushed_at": "2026-12-26",
+  "stars": 0,
+  "language": "TypeScript"
+}
