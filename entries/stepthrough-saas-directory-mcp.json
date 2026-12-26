@@ -1,0 +1,23 @@
+{
+  "name": "Stepthrough SaaS Directory MCP",
+  "url": "https://github.com/rbreen983/stepthrough-saas-mcp",
+  "description": "Remote MCP server (Streamable HTTP, no key) to submit a SaaS product to a free, hand-reviewed SaaS directory, check whether it is listed, and get the category names.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "directory",
+    "saas",
+    "submission",
+    "marketing"
+  ],
+  "github": "https://github.com/rbreen983/stepthrough-saas-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "rbreen983",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-26",
+  "pushed_at": "2026-12-26",
+  "stars": 1,
+  "language": "TypeScript"
+}
