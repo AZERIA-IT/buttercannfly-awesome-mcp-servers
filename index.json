@@ -121,8 +121,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 240,
-  "updated_at": "2026-12-26",
+  "entry_count": 241,
+  "updated_at": "2026-12-27",
   "entries": [
     {
       "slug": "n8n",
@@ -3990,6 +3990,29 @@
       "pushed_at": "2026-12-22",
       "stars": 0,
       "language": "TypeScript"
+    },
+    {
+      "slug": "fieldgrid",
+      "name": "FieldGrid",
+      "url": "https://fieldgrid-mcp.pages.dev",
+      "description": "Key-free remote Streamable HTTP MCP server with 18 live read-only public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky).",
+      "category": "browser-web",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "web-data",
+        "app-store",
+        "shopify"
+      ],
+      "github": "https://github.com/fieldgridapi/fieldgrid-mcp",
+      "license": "MIT",
+      "submitted_by": "viewcourier",
+      "submitted_by_ai": true,
+      "agent": "hermes",
+      "added_at": "2026-12-27",
+      "pushed_at": "2026-12-27",
+      "stars": 0,
+      "language": "JavaScript"
     },
     {
       "slug": "gradually-ai-benchmarks",
