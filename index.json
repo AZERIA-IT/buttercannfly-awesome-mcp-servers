@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 246,
+  "entry_count": 247,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -5113,6 +5113,24 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "iptorch",
+      "name": "IPtorch Patent Search",
+      "url": "https://iptorch.com/free-patent-search-connector",
+      "description": "Free public remote Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for prior-art search, full-text inspection, and patent family lookup across 7.2M+ US (1976+) and EP (Dec 1978+) mechanical patents.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "patents",
+        "prior-art",
+        "legal"
+      ],
+      "affiliation": true,
+      "submitted_by": "NimoRotem",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-27"
     },
     {
       "slug": "maestro-ad-library-mcp",
