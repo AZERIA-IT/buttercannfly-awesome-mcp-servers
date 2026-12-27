@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 250,
+  "entry_count": 251,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -4928,6 +4928,26 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-21"
+    },
+    {
+      "slug": "agencyx",
+      "name": "AgencyX",
+      "url": "https://agencyx.dev/developers",
+      "description": "Hosted Streamable HTTP MCP server (https://cms.agencyx.dev/api/mcp, OAuth 2.1 or token) for the AgencyX website builder. Agents create, edit and publish pages, blog posts, forms and SEO settings. Free plan: 1 editor, 10 pages.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "website-builder",
+        "cms",
+        "oauth"
+      ],
+      "license": "Proprietary",
+      "affiliation": true,
+      "submitted_by": "kb-innovibe",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-27"
     },
     {
       "slug": "ai-fusion-one",
