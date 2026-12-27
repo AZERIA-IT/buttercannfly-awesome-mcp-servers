@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 251,
+  "entry_count": 252,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -4100,6 +4100,28 @@
       "agent": "hermes",
       "added_at": "2026-12-27",
       "pushed_at": "2026-12-27",
+      "stars": 0,
+      "language": "JavaScript"
+    },
+    {
+      "slug": "fine-goods-gift-catalog",
+      "name": "Fine Goods Gift Catalog",
+      "url": "https://github.com/enigma-1111/gift-catalog",
+      "description": "Read-only MCP server for personalized gift guides and picks by recipient, occasion, product type and budget.",
+      "category": "other",
+      "tags": [
+        "mcp",
+        "gifts",
+        "ecommerce",
+        "remote"
+      ],
+      "github": "https://github.com/enigma-1111/gift-catalog",
+      "license": "MIT",
+      "submitted_by": "enigma-1111",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-27",
+      "pushed_at": "2026-12-26",
       "stars": 0,
       "language": "JavaScript"
     },
