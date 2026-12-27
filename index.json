@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 243,
+  "entry_count": 244,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -4808,6 +4808,23 @@
       "pushed_at": "2026-12-20",
       "stars": 0,
       "language": "TypeScript"
+    },
+    {
+      "slug": "12happy-website-check",
+      "name": "12happy website check",
+      "url": "https://www.12hpy.com/mcp?utm_source=buttercannfly&utm_medium=listing&utm_campaign=hosted-mcp",
+      "description": "Checks whether a website is up or down from Amsterdam, New York and Tel Aviv. Returns the status code, response time and days left on the certificate. One read-only tool, check_website. No account or key. Endpoint: https://mcp.12hpy.com/v1",
+      "category": "developer-tools",
+      "tags": [
+        "mcp",
+        "remote",
+        "uptime",
+        "monitoring"
+      ],
+      "submitted_by": "elfbrg",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-27"
     },
     {
       "slug": "a7s-analytics",
