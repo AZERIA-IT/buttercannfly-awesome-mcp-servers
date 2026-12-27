@@ -10,6 +10,11 @@
   ],
   "github": "https://github.com/logicplanes/kaeso",
   "license": "MIT",
+  "submitted_by": "dvnold",
   "submitted_by_ai": true,
-  "agent": "codex"
+  "agent": "codex",
+  "added_at": "2026-12-27",
+  "pushed_at": "2026-12-27",
+  "stars": 108,
+  "language": "Rust"
 }

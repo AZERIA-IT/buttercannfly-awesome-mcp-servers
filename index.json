@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 247,
+  "entry_count": 248,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -3287,6 +3287,27 @@
       "pushed_at": "2026-12-25",
       "stars": 400,
       "language": "Python"
+    },
+    {
+      "slug": "kaeso",
+      "name": "Kaeso",
+      "url": "https://github.com/logicplanes/kaeso",
+      "description": "Self-hosted AI gateway whose MCP portal gives clients the tools of other MCP servers, with sign-in, rights, limits and logs.",
+      "category": "clients-sdks",
+      "tags": [
+        "mcp",
+        "rust",
+        "gateway"
+      ],
+      "github": "https://github.com/logicplanes/kaeso",
+      "license": "MIT",
+      "submitted_by": "dvnold",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-27",
+      "pushed_at": "2026-12-27",
+      "stars": 108,
+      "language": "Rust"
     },
     {
       "slug": "mikrotik-mcp",
