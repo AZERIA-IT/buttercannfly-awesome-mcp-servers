@@ -12,5 +12,10 @@
   "github": "https://github.com/tinyfish-io/tinyfish-mcp-server",
   "license": "MIT",
   "affiliation": true,
-  "submitted_by_ai": true
+  "submitted_by": "homer-fish",
+  "submitted_by_ai": true,
+  "added_at": "2026-12-27",
+  "pushed_at": "2026-12-23",
+  "stars": 22,
+  "language": "TypeScript"
 }
