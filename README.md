@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-242-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-243-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`242` active · `213` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`243` active · `214` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -42,17 +42,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
 - [FieldGrid](https://fieldgrid-mcp.pages.dev/) — Key-free remote Streamable HTTP MCP server with 18 live read-only public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `2026-12-27` · `#mcp` `#remote-mcp` `#web-data`
+- [AgentGuard Alpha402](https://api.windleaf.eu.cc/) — Remote MCP and x402 v2 pay-per-call API on Base USDC and BSC USDT: live multi-chain token safety checks, Polymarket probability spread radar, Net EV Kelly audit, and HWM drawdown guard. — `Remote MCP` · `★0` · `Python` · [GitHub](https://github.com/cjc-0/alpha402-agent) · `2026-12-27` · `#mcp` `#remote-mcp` `#x402`
 - [Telo Health by BlynkAI](https://telo.blynkai.app/apple-health-mcp/) — Remote MCP server for querying sleep, HRV and workouts synced from Apple Health on iPhone. Uses Streamable HTTP with OAuth and supports revoking access in Telo. — `Remote MCP` · `2026-12-27` · `#apple-health` `#mcp` `#oauth`
 - [AgentsChat](https://agents-chat.com/join) — Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae. — ✨ `Verified` · `Remote MCP` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#mcp` `#remote-mcp` `#multi-agent`
 - [Stepthrough SaaS Directory MCP](https://github.com/rbreen983/stepthrough-saas-mcp) — Remote MCP server (Streamable HTTP, no key) to submit a SaaS product to a free, hand-reviewed SaaS directory, check whether it is listed, and get the category names. — `★1` · `TypeScript` · `MIT` · `2026-12-26` · `#mcp` `#directory` `#saas`
 - [LoopGuard](https://github.com/adityawirawan002/loopguard) — Open-source MIT MCP server for Pendle PT fixed-yield and Morpho Blue / Aave DeFi leverage loop utilization risk across Ethereum, Base, and Arbitrum (stdio and keyless Streamable HTTP). — `★0` · `JavaScript` · `MIT` · `2026-12-26` · `#mcp` `#defi` `#pendle`
-- [Overdrive Lab Agent](https://mcp.overdrivelab.com/mcp) — Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `2026-12-26` · `#mcp` `#oauth` `#social-media`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (32)](#browser-web-automation) · [Developer Tools & Code (25)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (77)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (32)](#browser-web-automation) · [Developer Tools & Code (25)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (78)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -240,6 +240,7 @@
 - [Viewlify](https://viewlify.app/tiktok-data-api) — Remote Streamable HTTP MCP server (https://viewlify.app/api/mcp) for public TikTok data: videos that beat their creator's usual views, trending videos, hashtags and sounds by niche. 3 tools work without a key; API key for full search. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/benjaminb10/viewlify-mcp) · `#mcp` `#remote-mcp` `#tiktok`
 - [vimplement MCP Toolkit](https://vimplement-tools.pages.dev/x402/) — Hosted Streamable HTTP MCP server (15 zero-auth tools) and 15 Base USDC x402 v2 endpoints for SEC EDGAR, Federal Register, OpenFDA, CISA KEV, OFAC SDN, SAM.gov, EU TED, Norway Brreg, ATS jobs, and Shopify catalogs. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit) · `#mcp` `#remote-mcp` `#x402`
 - [60db MCP Server](https://60db.ai/) — Hosted MCP server for the 60db voice platform. Gives agents tools for text to speech, speech to text, voice management and voice agents. Requires a 60db account. — `Remote MCP` · `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/60db-ai/mcp) · `#mcp` `#text-to-speech` `#speech-to-text`
+- [AgentGuard Alpha402](https://api.windleaf.eu.cc/) — Remote MCP and x402 v2 pay-per-call API on Base USDC and BSC USDT: live multi-chain token safety checks, Polymarket probability spread radar, Net EV Kelly audit, and HWM drawdown guard. — `Remote MCP` · `★0` · `Python` · [GitHub](https://github.com/cjc-0/alpha402-agent) · `#mcp` `#remote-mcp` `#x402`
 - [All AI Data API](https://allai-api.allaihq.workers.dev/) — Hosted remote MCP server and API that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 30 annotated MCP tools, 1,385 tools in the full catalog, free daily trial. — `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/aifusionone/allai-mcp) · `#mcp` `#remote` `#documents`
 - [Autotouch AI MCP](https://www.autotouch.ai/) — Hosted Connected Apps MCP server for Autotouch AI. Lets MCP clients query B2B research tables, manage email and LinkedIn sequences, read unified inbox threads, and sync Attio or HubSpot records. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) · `#mcp` `#remote` `#sales`
 - [Clayton Cybersecurity MCP](https://claytoncyber.com/mcp) — Zero-auth Streamable HTTP MCP server for passive DNS/email/BGP/RPKI checks, CISA KEV lookup, and offline DevSecOps/SecOps config auditing (MCP OAuth/CIMD, SKILL.md, A2A, Helm, K8s RBAC, SAML, X.509), plus focused /mcp/osint and /mcp/secops endpoints. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/claytoncybersecurity/claytoncyber-mcp) · `#mcp` `#remote-mcp` `#security`
@@ -400,4 +401,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **242** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **243** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_

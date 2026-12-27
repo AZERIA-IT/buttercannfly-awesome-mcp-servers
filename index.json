@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 242,
+  "entry_count": 243,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -3789,6 +3789,29 @@
       "pushed_at": "2026-11-12",
       "stars": 0,
       "language": "TypeScript"
+    },
+    {
+      "slug": "agentguard-alpha402",
+      "name": "AgentGuard Alpha402",
+      "url": "https://api.windleaf.eu.cc",
+      "description": "Remote MCP and x402 v2 pay-per-call API on Base USDC and BSC USDT: live multi-chain token safety checks, Polymarket probability spread radar, Net EV Kelly audit, and HWM drawdown guard.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "x402",
+        "defi",
+        "prediction-markets"
+      ],
+      "github": "https://github.com/cjc-0/alpha402-agent",
+      "affiliation": true,
+      "submitted_by": "cjc-0",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-27",
+      "pushed_at": "2026-12-27",
+      "stars": 0,
+      "language": "Python"
     },
     {
       "slug": "all-ai-data-api",
