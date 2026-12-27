@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 245,
+  "entry_count": 246,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -5187,6 +5187,25 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-25"
+    },
+    {
+      "slug": "overchat",
+      "name": "Overchat",
+      "url": "https://overchat.ai/mcp",
+      "description": "Hosted MCP server for generating and editing images and videos with 60 AI models over Streamable HTTP, with OAuth 2.1 or an API key.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote",
+        "image-generation",
+        "video-generation",
+        "oauth"
+      ],
+      "affiliation": true,
+      "submitted_by": "whitespaceship",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-27"
     },
     {
       "slug": "peeve",
