@@ -1,0 +1,15 @@
+{
+  "name": "Telo Health by BlynkAI",
+  "url": "https://telo.blynkai.app/apple-health-mcp/",
+  "description": "Remote MCP server for querying sleep, HRV and workouts synced from Apple Health on iPhone. Uses Streamable HTTP with OAuth and supports revoking access in Telo.",
+  "category": "remote-mcp",
+  "tags": [
+    "apple-health",
+    "mcp",
+    "oauth"
+  ],
+  "submitted_by": "weiweiwang",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-27"
+}

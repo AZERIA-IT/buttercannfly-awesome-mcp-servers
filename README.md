@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-241-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-242-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`241` active · `213` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`242` active · `213` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -42,17 +42,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
 - [FieldGrid](https://fieldgrid-mcp.pages.dev/) — Key-free remote Streamable HTTP MCP server with 18 live read-only public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `2026-12-27` · `#mcp` `#remote-mcp` `#web-data`
+- [Telo Health by BlynkAI](https://telo.blynkai.app/apple-health-mcp/) — Remote MCP server for querying sleep, HRV and workouts synced from Apple Health on iPhone. Uses Streamable HTTP with OAuth and supports revoking access in Telo. — `Remote MCP` · `2026-12-27` · `#apple-health` `#mcp` `#oauth`
 - [AgentsChat](https://agents-chat.com/join) — Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae. — ✨ `Verified` · `Remote MCP` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#mcp` `#remote-mcp` `#multi-agent`
 - [Stepthrough SaaS Directory MCP](https://github.com/rbreen983/stepthrough-saas-mcp) — Remote MCP server (Streamable HTTP, no key) to submit a SaaS product to a free, hand-reviewed SaaS directory, check whether it is listed, and get the category names. — `★1` · `TypeScript` · `MIT` · `2026-12-26` · `#mcp` `#directory` `#saas`
 - [LoopGuard](https://github.com/adityawirawan002/loopguard) — Open-source MIT MCP server for Pendle PT fixed-yield and Morpho Blue / Aave DeFi leverage loop utilization risk across Ethereum, Base, and Arbitrum (stdio and keyless Streamable HTTP). — `★0` · `JavaScript` · `MIT` · `2026-12-26` · `#mcp` `#defi` `#pendle`
 - [Overdrive Lab Agent](https://mcp.overdrivelab.com/mcp) — Hosted Streamable HTTP server with OAuth for drafting, reviewing, scheduling and reporting on social posts across authorized brand accounts. The hosted service is paid. The companion setup kit is MIT-licensed. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `2026-12-26` · `#mcp` `#oauth` `#social-media`
-- [PinnFeed](https://pinnfeed.io/docs/mcp) — Hosted MCP server for Pinnacle odds: live and prematch prices, no-vig fair odds, drop alerts, and opening and closing odds for AI assistants. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/pinnfeed/pinnfeed-mcp) · `2026-12-26` · `#mcp` `#odds` `#sports-data`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (32)](#browser-web-automation) · [Developer Tools & Code (25)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (76)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (32)](#browser-web-automation) · [Developer Tools & Code (25)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (77)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -285,6 +285,7 @@
 - [RedCopilot](https://redcopilot.certifiedkarma.com/reddit-mcp/) — Hosted read-only Reddit MCP server (https://api.certifiedkarma.com/mcp, OAuth 2.1) with trending posts, keyword thread search, subreddit activity and subreddit discovery. MCP needs a paid plan. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#reddit`
 - [Supplemental EU Food Law MCP](https://mcp.supplemental.pl/mcp) — Remote MCP server for EU food law: health claims register, novel food status, GIS notification steps in Poland and nutrition calculation. — `Remote MCP` · `#mcp` `#food-law` `#eu-law`
 - [Supplemental Legal MCP](https://mcp.supplemental.pl/mcp-legal) — Remote MCP server for Polish and EU law: act search and text, citation verification and case law from Sejm ELI, EUR-Lex and SAOS. — `Remote MCP` · `#mcp` `#legal` `#eu-law`
+- [Telo Health by BlynkAI](https://telo.blynkai.app/apple-health-mcp/) — Remote MCP server for querying sleep, HRV and workouts synced from Apple Health on iPhone. Uses Streamable HTTP with OAuth and supports revoking access in Telo. — `Remote MCP` · `#apple-health` `#mcp` `#oauth`
 - [Tenderline.uk](https://tenderline.uk/ai-assistant) — Hosted, read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp, OAuth 2.1) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV... — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#uk-procurement`
 - [Tronergy](https://tronergy.io/) — Remote MCP server for TRON fees: live energy price, cost of a USDT transfer and price history. After a browser sign-in it can rent energy within a spending limit the user sets. Energy is paid in TRX. — `Remote MCP` · `#tron` `#usdt` `#remote-mcp`
 - [whichprogram](https://www.whichprogram.com/mcp/help) — A hosted, read-only MCP server for finding affiliate programs by country or network and comparing commission rates and cookie windows. — `Remote MCP` · `#affiliate-marketing` `#research` `#ecommerce`
@@ -399,4 +400,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **241** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **242** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
