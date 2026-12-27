@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-249-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-250-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`249` active · `217` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`250` active · `217` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,7 +53,7 @@
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (33)](#browser-web-automation) · [Developer Tools & Code (26)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (80)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (33)](#browser-web-automation) · [Developer Tools & Code (26)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (81)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -284,6 +284,7 @@
 - [Instaseer MCP](https://www.instaseer.com/mcp) — Hosted MCP server for comparing saved public Instagram account reports and reading post evidence with source links. Uses OAuth and requires owner approval for new research. — `Remote MCP` · `#instagram` `#analytics` `#research`
 - [IPtorch Patent Search](https://iptorch.com/free-patent-search-connector) — Free public remote Streamable HTTP MCP server (https://iptorch.com/mcp/open, no API key) for prior-art search, full-text inspection, and patent family lookup across 7.2M+ US (1976+) and EP (Dec 1978+) mechanical patents. — `Remote MCP` · `#mcp` `#remote-mcp` `#patents`
 - [Maestro Ad Library MCP](https://maestrogtm.com/b2b-ad-library/connect/) — Search LinkedIn and Meta ads by advertiser or phrase and compare ad copy with landing pages through a remote MCP server. Search requires no API key. — `Remote MCP` · `#mcp` `#advertising` `#linkedin`
+- [Marly Studio](https://marly.studio/) — Hosted MCP server for turning long videos into short vertical clips: upload or import a video, check job status and fetch captioned MP4s. Requires a Marly account and a scoped bearer token. — `Remote MCP` · `#mcp` `#remote-mcp` `#video`
 - [MartLLM](https://martllm.com/docs/mcp?ref=agent:buttercannfly) — Hosted MCP server that lists models, prices a request and makes images, videos and text from one API key. A keyless read-only mode covers model and price lookups. — `Remote MCP` · `#mcp` `#remote-mcp` `#video`
 - [Moon Catcher Wire](https://www.mooncatcherwire.com/agents/) — Free, keyless remote MCP server for crypto news: stories ranked by AI market-impact score, search, topics, an AI market digest and Bitcoin signals. — `Remote MCP` · `#mcp` `#remote-mcp` `#crypto`
 - [OddiseusWire](https://oddiwire.com/docs.html) — Hosted, read-only MCP server (https://oddiwire.com/mcp) for esports odds: live and pre-match prices with no-vig probabilities for League of Legends, CS2, Dota 2 and Valorant. — `Remote MCP` · `#mcp` `#esports` `#odds`
@@ -408,4 +409,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **249** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **250** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_

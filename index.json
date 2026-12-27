@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 249,
+  "entry_count": 250,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -5193,6 +5193,25 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "marly-studio",
+      "name": "Marly Studio",
+      "url": "https://marly.studio/",
+      "description": "Hosted MCP server for turning long videos into short vertical clips: upload or import a video, check job status and fetch captioned MP4s. Requires a Marly account and a scoped bearer token.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "video",
+        "captions",
+        "short-form-video"
+      ],
+      "affiliation": true,
+      "submitted_by": "waxeye7",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-27"
     },
     {
       "slug": "martllm",
