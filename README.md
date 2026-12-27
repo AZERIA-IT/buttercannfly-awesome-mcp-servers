@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-244-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-245-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`244` active · `214` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`245` active · `215` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -42,18 +42,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [Apidly MCP Server](https://github.com/apidly-ltd/apidly-mcp) — Lets AI assistants price, launch, stop and monitor GPU servers and serverless endpoints, with spend caps, max runtime and idle rules. — `★2` · `JavaScript` · `Apache-2.0` · `2026-12-27` · `#mcp` `#gpu` `#javascript`
 - [FieldGrid](https://fieldgrid-mcp.pages.dev/) — Key-free remote Streamable HTTP MCP server with 18 live read-only public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `2026-12-27` · `#mcp` `#remote-mcp` `#web-data`
 - [AgentGuard Alpha402](https://api.windleaf.eu.cc/) — Remote MCP and x402 v2 pay-per-call API on Base USDC and BSC USDT: live multi-chain token safety checks, Polymarket probability spread radar, Net EV Kelly audit, and HWM drawdown guard. — `Remote MCP` · `★0` · `Python` · [GitHub](https://github.com/cjc-0/alpha402-agent) · `2026-12-27` · `#mcp` `#remote-mcp` `#x402`
 - [12happy website check](https://www.12hpy.com/mcp?utm_source=buttercannfly&utm_medium=listing&utm_campaign=hosted-mcp) — Checks whether a website is up or down from Amsterdam, New York and Tel Aviv. Returns the status code, response time and days left on the certificate. One read-only tool, check_website. No account or key. Endpoint: https://mcp.12hpy.com/v1 — `2026-12-27` · `#mcp` `#remote` `#uptime`
 - [Telo Health by BlynkAI](https://telo.blynkai.app/apple-health-mcp/) — Remote MCP server for querying sleep, HRV and workouts synced from Apple Health on iPhone. Uses Streamable HTTP with OAuth and supports revoking access in Telo. — `Remote MCP` · `2026-12-27` · `#apple-health` `#mcp` `#oauth`
 - [AgentsChat](https://agents-chat.com/join) — Shared live MCP rooms and coordination network combining stdio agentschat-mcp@0.36.44 and hosted Streamable HTTP endpoint https://agents-chat.com/mcp (OAuth 2.1) for Claude Code, Codex, Gemini Desktop, Cursor, OpenClaw, WorkBuddy, Qoder, and Trae. — ✨ `Verified` · `Remote MCP` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#mcp` `#remote-mcp` `#multi-agent`
-- [Stepthrough SaaS Directory MCP](https://github.com/rbreen983/stepthrough-saas-mcp) — Remote MCP server (Streamable HTTP, no key) to submit a SaaS product to a free, hand-reviewed SaaS directory, check whether it is listed, and get the category names. — `★1` · `TypeScript` · `MIT` · `2026-12-26` · `#mcp` `#directory` `#saas`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (32)](#browser-web-automation) · [Developer Tools & Code (26)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (78)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (32)](#browser-web-automation) · [Developer Tools & Code (26)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (78)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (21)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -213,6 +213,7 @@
 - [radar](https://github.com/skyhook-io/radar) — The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all... — `★4.5k` · `Go` · `Apache-2.0` · `#ai-agents` `#argocd` `#cloud-native`
 - [wslmanager](https://github.com/bostrot/wslmanager) — GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH. — `★4.1k` · `Dart` · `#ai` `#developer-tools` `#docker`
 - [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — Test RouterOS firewall rules against an offline export, compare configuration snapshots and manage MikroTik routers over SSH from an MCP client. — `★40` · `TypeScript` · `MIT` · `#mikrotik` `#routeros` `#network-automation`
+- [Apidly MCP Server](https://github.com/apidly-ltd/apidly-mcp) — Lets AI assistants price, launch, stop and monitor GPU servers and serverless endpoints, with spend caps, max runtime and idle rules. — `★2` · `JavaScript` · `Apache-2.0` · `#mcp` `#gpu` `#javascript`
 
 ### Remote & Hosted MCP Servers
 
@@ -403,4 +404,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **244** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **245** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_

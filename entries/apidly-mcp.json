@@ -10,5 +10,11 @@
     "infrastructure"
   ],
   "github": "https://github.com/apidly-ltd/apidly-mcp",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "submitted_by": "idimetrix",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-27",
+  "pushed_at": "2026-12-26",
+  "stars": 2,
+  "language": "JavaScript"
 }

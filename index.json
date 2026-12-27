@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 244,
+  "entry_count": 245,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -3495,6 +3495,27 @@
       "language": "TypeScript",
       "verified_badge": true,
       "badge_verified_at": "2026-12-26"
+    },
+    {
+      "slug": "apidly-mcp",
+      "name": "Apidly MCP Server",
+      "url": "https://github.com/apidly-ltd/apidly-mcp",
+      "description": "Lets AI assistants price, launch, stop and monitor GPU servers and serverless endpoints, with spend caps, max runtime and idle rules.",
+      "category": "cloud-devops",
+      "tags": [
+        "mcp",
+        "gpu",
+        "javascript",
+        "infrastructure"
+      ],
+      "github": "https://github.com/apidly-ltd/apidly-mcp",
+      "license": "Apache-2.0",
+      "submitted_by": "idimetrix",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-27",
+      "pushed_at": "2026-12-26",
+      "stars": 2,
+      "language": "JavaScript"
     },
     {
       "slug": "gsc-pap",
