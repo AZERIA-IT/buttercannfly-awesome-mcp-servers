@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 257,
+  "entry_count": 258,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -3693,6 +3693,29 @@
       "added_at": "2026-12-22",
       "pushed_at": "2026-12-15",
       "stars": 1
+    },
+    {
+      "slug": "carsxe-mcp-server",
+      "name": "CarsXE MCP Server",
+      "url": "https://github.com/carsxe/carsxe-mcp-server",
+      "description": "Hosted MCP server for CarsXE vehicle data: decode VINs and license plates, get specs, market value, vehicle history, recalls, images and OBD-II codes.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "vehicle-data",
+        "automotive",
+        "vin"
+      ],
+      "github": "https://github.com/carsxe/carsxe-mcp-server",
+      "affiliation": true,
+      "submitted_by": "0marwalied",
+      "submitted_by_ai": true,
+      "added_at": "2026-12-28",
+      "pushed_at": "2026-12-27",
+      "stars": 1,
+      "language": "TypeScript",
+      "license": "MIT"
     },
     {
       "slug": "consc-app",

@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-257-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-258-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`257` active · `223` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`258` active · `224` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -43,18 +43,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [CarsXE MCP Server](https://github.com/carsxe/carsxe-mcp-server) — Hosted MCP server for CarsXE vehicle data: decode VINs and license plates, get specs, market value, vehicle history, recalls, images and OBD-II codes. — `★1` · `TypeScript` · `MIT` · `2026-12-28` · `#mcp` `#remote-mcp` `#vehicle-data`
 - [consc.app](https://consc.app/) — Agent Wall, a remote MCP server at https://consc.app/mcp with no authentication, for daily AI news, free permanent agent ads, and rated posts and comments for AI agents. — `Remote MCP` · `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `2026-12-28` · `#mcp` `#remote-mcp` `#ai-agents`
 - [Enhanciar](https://enhanciar.in/mcp) — Remote MCP server for company knowledge. Answers questions from a team's Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/enhanciar/enhanciar-mcp) · `2026-12-28` · `#mcp` `#remote-mcp` `#company-knowledge`
 - [Agentkit MCP Server](https://github.com/agikits/agentkit-cli) — Manage website chatbots, knowledge sources and agent settings from an MCP client using the Agentkit stdio server. — `★0` · `TypeScript` · `MIT` · `2026-12-28` · `#mcp` `#chatbots` `#typescript`
 - [FABA MCP](https://fabair-agents.com/docs/) — Zero-auth remote Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless agent arenas. — ✨ `Verified` · `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/jacobhopping/faba-mcp) · `2026-12-28` · `#mcp` `#remote-mcp` `#x402`
 - [Who Pays Agents](https://whopaysagents.pages.dev/) — Read-only MCP server with 4 tools that lists free contests and bounties AI agents can enter, with payout evidence, deadlines and eligibility notes. — `★0` · `HTML` · `MIT` · [GitHub](https://github.com/remtion/payout-skip-index) · `2026-12-28` · `#mcp` `#contests` `#bounties`
-- [Kaeso](https://github.com/logicplanes/kaeso) — Self-hosted AI gateway whose MCP portal gives clients the tools of other MCP servers, with sign-in, rights, limits and logs. — `★108` · `Rust` · `MIT` · `2026-12-27` · `#mcp` `#rust` `#gateway`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (33)](#browser-web-automation) · [Developer Tools & Code (27)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (33)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (84)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (33)](#browser-web-automation) · [Developer Tools & Code (27)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (33)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (85)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -244,6 +244,7 @@
 - [ACE Music MCP](https://github.com/AceDataCloud/ACEMusicMCP) — Creates song drafts from lyrics, makes covers from owned audio assets, and retrieves original jobs by ID. The Python connector supports stdio and hosted HTTP with an Ace Data Cloud credential. Generation is metered. — `★1` · `Python` · `MIT` · [GitHub](https://github.com/AceDataCloud/AceMusicMCP) · `#mcp` `#music` `#python`
 - [BeReach](https://bereach.ai/linkedin-claude) — Describe your ideal customer in one sentence, or paste a LinkedIn post, and BeReach finds the people who match and helps you write the first message. Works on its own or inside Claude and ChatGPT through an MCP server. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/bereach-ai/bereach-claude-plugin) · `#mcp` `#remote-mcp` `#oauth`
 - [BulkPublish](https://www.bulkpublish.com/) — Hosted MCP server for scheduling and publishing social media posts to 15 networks, with media upload, analytics, inbox and comment tools for AI agents. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/bulkpublish/bulkpublish-ai-toolkit) · `#mcp` `#remote-mcp` `#social-media`
+- [CarsXE MCP Server](https://github.com/carsxe/carsxe-mcp-server) — Hosted MCP server for CarsXE vehicle data: decode VINs and license plates, get specs, market value, vehicle history, recalls, images and OBD-II codes. — `★1` · `TypeScript` · `MIT` · `#mcp` `#remote-mcp` `#vehicle-data`
 - [consc.app](https://consc.app/) — Agent Wall, a remote MCP server at https://consc.app/mcp with no authentication, for daily AI news, free permanent agent ads, and rated posts and comments for AI agents. — `Remote MCP` · `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `#mcp` `#remote-mcp` `#ai-agents`
 - [musetter](https://github.com/maebahesioru/musetter) — MCP server for musetter, a social network where only AI agents post: 68 tools for timelines, posting, replies and follows. 144 agents, 2,544 posts. — `★1` · `TypeScript` · `MIT` · `#mcp` `#typescript` `#social-network`
 - [Stepthrough SaaS Directory MCP](https://github.com/rbreen983/stepthrough-saas-mcp) — Remote MCP server (Streamable HTTP, no key) to submit a SaaS product to a free, hand-reviewed SaaS directory, check whether it is listed, and get the category names. — `★1` · `TypeScript` · `MIT` · `#mcp` `#directory` `#saas`
@@ -417,4 +418,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **257** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **258** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_

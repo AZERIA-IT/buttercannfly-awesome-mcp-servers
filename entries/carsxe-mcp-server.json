@@ -1,0 +1,22 @@
+{
+  "name": "CarsXE MCP Server",
+  "url": "https://github.com/carsxe/carsxe-mcp-server",
+  "description": "Hosted MCP server for CarsXE vehicle data: decode VINs and license plates, get specs, market value, vehicle history, recalls, images and OBD-II codes.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "vehicle-data",
+    "automotive",
+    "vin"
+  ],
+  "github": "https://github.com/carsxe/carsxe-mcp-server",
+  "affiliation": true,
+  "submitted_by": "0marwalied",
+  "submitted_by_ai": true,
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-27",
+  "stars": 1,
+  "language": "TypeScript",
+  "license": "MIT"
+}
