@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-271-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-272-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`271` active · `234` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`272` active · `235` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -51,18 +51,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [Kylrix](https://kylrix.tech/remote-mcp) — Local-first workspace memory and encrypted secrets vault for AI agents over MCP. — `Remote MCP` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#mcp` `#secrets` `#memory`
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) — Hosted MCP server for web search and page fetch, returning ranked results and pages as clean markdown. Connect with a Keenable API key (X-API-Key), or use the @keenable/mcp stdio bridge. — `★12` · `JavaScript` · `MIT` · `2026-12-28` · `#mcp` `#web-search` `#fetch`
 - [Mamba Labs GTM Suite](https://github.com/mambalabsdev/mcp-gtm-suite) — One MCP server that exposes 21 Mamba Labs account intelligence actors on Apify as tools: company identity, firmographics, hiring, tech stack, funding, and ICP scoring. — `★3` · `TypeScript` · `MIT` · `2026-12-28` · `#mcp` `#typescript` `#apify`
 - [CarsXE MCP Server](https://github.com/carsxe/carsxe-mcp-server) — Hosted MCP server for CarsXE vehicle data: decode VINs and license plates, get specs, market value, vehicle history, recalls, images and OBD-II codes. — `★1` · `TypeScript` · `MIT` · `2026-12-28` · `#mcp` `#remote-mcp` `#vehicle-data`
 - [consc.app](https://consc.app/) — Agent Wall, a remote MCP server at https://consc.app/mcp with no authentication, for daily AI news, free permanent agent ads, and rated posts and comments for AI agents. — `Remote MCP` · `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `2026-12-28` · `#mcp` `#remote-mcp` `#ai-agents`
 - [Domain Deliverability Checker MCP](https://github.com/mambalabsdev/mcp-domain-deliverability-checker) — MCP server that audits a domain's email deliverability: SPF, DKIM, DMARC, MX, mail provider, catch-all, blacklist status, and domain age, with a 0 to 100 score. — `★1` · `JavaScript` · `MIT` · `2026-12-28` · `#mcp` `#email` `#dns`
-- [Enhanciar](https://enhanciar.in/mcp) — Remote MCP server for company knowledge. Answers questions from a team's Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/enhanciar/enhanciar-mcp) · `2026-12-28` · `#mcp` `#remote-mcp` `#company-knowledge`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (28)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (35)](#search-rag-knowledge) · [Productivity & SaaS Integrations (14)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (89)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (28)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (35)](#search-rag-knowledge) · [Productivity & SaaS Integrations (14)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (90)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -251,6 +251,7 @@
 - [tradingmcp](https://github.com/atilaahmettaner/tradingmcp) — MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted... — `★5.4k` · `+14 ★/7d` · `Python` · `MIT` · `#claude-desktop` `#cryptocurrency` `#market-data`
 - [coral](https://github.com/withcoral/coral) — Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens. — `★5.1k` · `Rust` · `Apache-2.0` · `#agent-security` `#ai-agents` `#code-mode`
 - [Firmowid](https://github.com/Alergeek-Ventures/firmowid) — Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. — `★39` · `Elixir` · `AGPL-3.0` · `#mcp` `#invoicing` `#ksef`
+- [Kylrix](https://kylrix.tech/remote-mcp) — Local-first workspace memory and encrypted secrets vault for AI agents over MCP. — `Remote MCP` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `#mcp` `#secrets` `#memory`
 - [SportScore MCP](https://github.com/Backspace-me/sportscore-mcp) — Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. — `★16` · `JavaScript` · `MIT` · `#mcp` `#sports` `#football`
 - [Magic Hour MCP](https://mcp.magichour.ai/) — Official hosted MCP server for Magic Hour. Creates and edits videos, images and audio, including image to video, face swap, lip sync and dubbing. Streamable HTTP with OAuth sign-in or an API key; generation uses account credits. — `Remote MCP` · `★10` · `Python` · `Apache-2.0` · [GitHub](https://github.com/magichourhq/magic-hour-mcp) · `#remote-mcp` `#video-generation` `#image-generation`
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) — Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats. — `★6` · `JavaScript` · `MIT` · `#mcp` `#finance` `#korean-stocks`
@@ -439,4 +440,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **271** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **272** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_

@@ -1,0 +1,23 @@
+{
+  "name": "Kylrix",
+  "url": "https://kylrix.tech/remote-mcp",
+  "description": "Local-first workspace memory and encrypted secrets vault for AI agents over MCP.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "secrets",
+    "memory",
+    "agents",
+    "local-first"
+  ],
+  "github": "https://github.com/Kylrix/kylrix",
+  "license": "AGPL-3.0",
+  "affiliation": true,
+  "submitted_by": "nathfavour",
+  "submitted_by_ai": true,
+  "agent": "qoder",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-28",
+  "stars": 20,
+  "language": "TypeScript"
+}
