@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-273-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-274-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`273` active · `236` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`274` active · `237` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -63,7 +63,7 @@
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (35)](#search-rag-knowledge) · [Productivity & SaaS Integrations (14)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (90)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (35)](#search-rag-knowledge) · [Productivity & SaaS Integrations (14)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (91)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -279,6 +279,7 @@
 - [Clayton Cybersecurity MCP](https://claytoncyber.com/mcp) — Zero-auth Streamable HTTP MCP server for passive DNS/email/BGP/RPKI checks, CISA KEV lookup, and offline DevSecOps/SecOps config auditing (MCP OAuth/CIMD, SKILL.md, A2A, Helm, K8s RBAC, SAML, X.509), plus focused /mcp/osint and /mcp/secops endpoints. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/claytoncybersecurity/claytoncyber-mcp) · `#mcp` `#remote-mcp` `#security`
 - [CoreHu GPU Cloud](https://corehu.com/developers/mcp) — Remote MCP server to search live cloud GPU offers, compare hourly prices, estimate job cost and, with OAuth and user approval, rent and manage GPU machines. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/halituzun/corehu-mcp) · `#gpu` `#cloud` `#remote`
 - [Edge Signals](https://signals.edge.report/) — Remote Streamable HTTP MCP server (https://signals.edge.report/mcp) for AI agents: live EVM gas, token risk and graded token verdicts, wallet balances, token price history, crypto news, Polymarket odds and funding signals. Pay per call with x402 USDC on Base. — `Remote MCP` · `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/konstantinbozukov/edge-signals-kits) · `#mcp` `#remote-mcp` `#x402`
+- [Grades.com Reviews MCP](https://github.com/smart-sites/grades-reviews-mcp) — Hosted remote MCP server for Grades.com review management: read and search a business's reviews, draft replies you confirm, send review requests and check AI Reputation. OAuth sign-in; paid plans with a 14-day trial. — `★0` · `Apache-2.0` · `#mcp` `#reviews` `#review-management`
 - [Gradually AI Benchmarks](https://www.gradually.ai/) — Read-only MCP server for comparing AI models by Gradually Meta-Score and GraduallyBench results. The public repository contains client configurations. Server code is private. — `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/blogmojo/gradually-connectors) · `#mcp` `#ai` `#benchmarks`
 - [Leadsets MCP Server](https://github.com/leadsets/leadsets-mcp) — Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents. — `★0` · `MIT` · `#b2b-data` `#enrichment` `#email-verification`
 - [LoopGuard](https://github.com/adityawirawan002/loopguard) — Open-source MIT MCP server for Pendle PT fixed-yield and Morpho Blue / Aave DeFi leverage loop utilization risk across Ethereum, Base, and Arbitrum (stdio and keyless Streamable HTTP). — `★0` · `JavaScript` · `MIT` · `#mcp` `#defi` `#pendle`
@@ -442,4 +443,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **273** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **274** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
