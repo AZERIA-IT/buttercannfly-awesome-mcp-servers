@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 263,
+  "entry_count": 264,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -5031,6 +5031,29 @@
       "pushed_at": "2026-12-24",
       "stars": 0,
       "language": "JavaScript"
+    },
+    {
+      "slug": "uk-companies-house-lookup-mcp",
+      "name": "UK Companies House Lookup MCP",
+      "url": "https://github.com/mambalabsdev/mcp-uk-companies-house-lookup",
+      "description": "MCP server for UK company, officer, and filing data from the public Companies House register, run through a Mamba Labs actor on Apify.",
+      "category": "productivity-apps",
+      "tags": [
+        "mcp",
+        "typescript",
+        "uk",
+        "companies",
+        "apify"
+      ],
+      "github": "https://github.com/mambalabsdev/mcp-uk-companies-house-lookup",
+      "license": "MIT",
+      "submitted_by": "mambabuilt",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-28",
+      "pushed_at": "2026-12-24",
+      "stars": 0,
+      "language": "TypeScript"
     },
     {
       "slug": "unhidea-research-mcp",
