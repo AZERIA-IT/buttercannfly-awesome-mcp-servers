@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-269-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-271-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`269` active · `233` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`271` active · `234` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -62,7 +62,7 @@
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (33)](#browser-web-automation) · [Developer Tools & Code (28)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (35)](#search-rag-knowledge) · [Productivity & SaaS Integrations (14)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (88)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (28)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (35)](#search-rag-knowledge) · [Productivity & SaaS Integrations (14)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (89)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -102,6 +102,7 @@
 - [Spec Workflow Mcp](https://github.com/Pimzino/spec-workflow-mcp) — A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and... — `★4.3k` · `TypeScript` · `GPL-3.0`
 - [freehire](https://github.com/strelov1/freehire) — Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension. — `★4.1k` · `Go` · `MIT` · `#ats` `#career` `#golang`
 - [Anything Analyzer](https://github.com/Mouseww/anything-analyzer) — 全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE \| All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis &amp; MCP server for agent... — `★4k` · `+17 ★/7d` · `TypeScript` · `Apache-2.0` · `#2api` `#ai-tools` `#analysis-cli`
+- [AIPex MCP](https://github.com/AIPexStudio/AIPex) — Privacy-first local browser automation MCP server (aipex-mcp-bridge) and Chrome extension connecting Claude Code, Cursor, and coding agents to your real browser tabs. — `★1.3k` · `TypeScript` · `MIT` · `#mcp` `#browser` `#chrome-extension`
 - [TinyFish MCP Server](https://github.com/tinyfish-io/tinyfish-mcp-server) — Official TinyFish MCP server for live web search, page fetching and extraction, browser automation, remote browser sessions, and page monitoring. — `★22` · `TypeScript` · `MIT` · `#mcp` `#web-search` `#browser-automation`
 - [BrowserGPT Agent by Nova (CIVAI)](https://nova.civai.co/agent/browsergpt-agent) — Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. Tool calls need a Nova account. — `★0` · `MIT` · [GitHub](https://github.com/civai-technologies/browsergpt-agent-mcp-by-nova-civai) · `#browser` `#automation` `#remote`
 - [FieldGrid](https://fieldgrid-mcp.pages.dev/) — Key-free remote Streamable HTTP MCP server with 18 live read-only public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `#mcp` `#remote-mcp` `#web-data`
@@ -320,6 +321,7 @@
 - [RedCopilot](https://redcopilot.certifiedkarma.com/reddit-mcp/) — Hosted read-only Reddit MCP server (https://api.certifiedkarma.com/mcp, OAuth 2.1) with trending posts, keyword thread search, subreddit activity and subreddit discovery. MCP needs a paid plan. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#reddit`
 - [Supplemental EU Food Law MCP](https://mcp.supplemental.pl/mcp) — Remote MCP server for EU food law: health claims register, novel food status, GIS notification steps in Poland and nutrition calculation. — `Remote MCP` · `#mcp` `#food-law` `#eu-law`
 - [Supplemental Legal MCP](https://mcp.supplemental.pl/mcp-legal) — Remote MCP server for Polish and EU law: act search and text, citation verification and case law from Sejm ELI, EUR-Lex and SAOS. — `Remote MCP` · `#mcp` `#legal` `#eu-law`
+- [Tapipop Arcade MCP](https://tapipop.com/mcp) — Stateless Streamable HTTP MCP server for validating, sandboxing, and publishing single-file HTML5 micro-games directly from Claude Code, Cursor, or Codex to Tapipop Arcade. — `Remote MCP` · `#mcp` `#remote-mcp` `#html5`
 - [Telo Health by BlynkAI](https://telo.blynkai.app/apple-health-mcp/) — Remote MCP server for querying sleep, HRV and workouts synced from Apple Health on iPhone. Uses Streamable HTTP with OAuth and supports revoking access in Telo. — `Remote MCP` · `#apple-health` `#mcp` `#oauth`
 - [Tenderline.uk](https://tenderline.uk/ai-assistant) — Hosted, read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp, OAuth 2.1) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV... — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#uk-procurement`
 - [Tronergy](https://tronergy.io/) — Remote MCP server for TRON fees: live energy price, cost of a USDT transfer and price history. After a browser sign-in it can rent energy within a spending limit the user sets. Energy is paid in TRX. — `Remote MCP` · `#tron` `#usdt` `#remote-mcp`
@@ -437,4 +439,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **269** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **271** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_

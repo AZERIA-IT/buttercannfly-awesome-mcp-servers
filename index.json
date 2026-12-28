@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 269,
+  "entry_count": 271,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -3414,6 +3414,30 @@
       "checked_at": "2026-12-28"
     },
     {
+      "slug": "aipex-mcp-bridge",
+      "name": "AIPex MCP",
+      "url": "https://github.com/AIPexStudio/AIPex",
+      "description": "Privacy-first local browser automation MCP server (aipex-mcp-bridge) and Chrome extension connecting Claude Code, Cursor, and coding agents to your real browser tabs.",
+      "category": "browser-web",
+      "tags": [
+        "mcp",
+        "browser",
+        "chrome-extension",
+        "automation",
+        "privacy"
+      ],
+      "github": "https://github.com/AIPexStudio/AIPex",
+      "license": "MIT",
+      "stars": 1295,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-19",
+      "affiliation": true,
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "human",
+      "added_at": "2026-12-29"
+    },
+    {
       "slug": "archlang",
       "name": "ArchLang MCP",
       "url": "https://github.com/ChanMeng666/archlang",
@@ -5990,6 +6014,25 @@
       "submitted_by_ai": true,
       "agent": "muse",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "tapipop-mcp",
+      "name": "Tapipop Arcade MCP",
+      "url": "https://tapipop.com/mcp",
+      "description": "Stateless Streamable HTTP MCP server for validating, sandboxing, and publishing single-file HTML5 micro-games directly from Claude Code, Cursor, or Codex to Tapipop Arcade.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "html5",
+        "games",
+        "publishing"
+      ],
+      "affiliation": true,
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "human",
+      "added_at": "2026-12-29"
     },
     {
       "slug": "telo-health-by-blynkai",
