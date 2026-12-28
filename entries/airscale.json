@@ -11,6 +11,8 @@
     "enrichment"
   ],
   "affiliation": true,
+  "submitted_by": "ViceScale",
   "submitted_by_ai": true,
-  "agent": "grok-bot"
+  "agent": "grok-bot",
+  "added_at": "2026-12-28"
 }

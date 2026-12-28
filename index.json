@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 267,
+  "entry_count": 268,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -5517,6 +5517,25 @@
       "agent": "grok-bot",
       "added_at": "2026-12-22",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "airscale",
+      "name": "Airscale MCP Server",
+      "url": "https://docs.airscale.io/mcp/airscale-mcp-server",
+      "description": "Official remote MCP server for B2B prospecting and data enrichment from 30+ data providers: search companies and people, find verified emails and phone numbers, and run AI lead research.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "b2b-data",
+        "lead-generation",
+        "enrichment"
+      ],
+      "affiliation": true,
+      "submitted_by": "ViceScale",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-28"
     },
     {
       "slug": "all-ai-forms",
