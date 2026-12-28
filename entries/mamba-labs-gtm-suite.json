@@ -1,0 +1,22 @@
+{
+  "name": "Mamba Labs GTM Suite",
+  "url": "https://github.com/mambalabsdev/mcp-gtm-suite",
+  "description": "One MCP server that exposes 21 Mamba Labs account intelligence actors on Apify as tools: company identity, firmographics, hiring, tech stack, funding, and ICP scoring.",
+  "category": "productivity-apps",
+  "tags": [
+    "mcp",
+    "typescript",
+    "apify",
+    "sales",
+    "b2b"
+  ],
+  "github": "https://github.com/mambalabsdev/mcp-gtm-suite",
+  "license": "MIT",
+  "submitted_by": "mambabuilt",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-22",
+  "stars": 3,
+  "language": "TypeScript"
+}

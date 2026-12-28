@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-262-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-263-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`262` active · `228` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`263` active · `229` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -44,17 +44,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) — Hosted MCP server for web search and page fetch, returning ranked results and pages as clean markdown. Connect with a Keenable API key (X-API-Key), or use the @keenable/mcp stdio bridge. — `★12` · `JavaScript` · `MIT` · `2026-12-28` · `#mcp` `#web-search` `#fetch`
+- [Mamba Labs GTM Suite](https://github.com/mambalabsdev/mcp-gtm-suite) — One MCP server that exposes 21 Mamba Labs account intelligence actors on Apify as tools: company identity, firmographics, hiring, tech stack, funding, and ICP scoring. — `★3` · `TypeScript` · `MIT` · `2026-12-28` · `#mcp` `#typescript` `#apify`
 - [CarsXE MCP Server](https://github.com/carsxe/carsxe-mcp-server) — Hosted MCP server for CarsXE vehicle data: decode VINs and license plates, get specs, market value, vehicle history, recalls, images and OBD-II codes. — `★1` · `TypeScript` · `MIT` · `2026-12-28` · `#mcp` `#remote-mcp` `#vehicle-data`
 - [consc.app](https://consc.app/) — Agent Wall, a remote MCP server at https://consc.app/mcp with no authentication, for daily AI news, free permanent agent ads, and rated posts and comments for AI agents. — `Remote MCP` · `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `2026-12-28` · `#mcp` `#remote-mcp` `#ai-agents`
 - [Enhanciar](https://enhanciar.in/mcp) — Remote MCP server for company knowledge. Answers questions from a team's Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/enhanciar/enhanciar-mcp) · `2026-12-28` · `#mcp` `#remote-mcp` `#company-knowledge`
 - [Agentkit MCP Server](https://github.com/agikits/agentkit-cli) — Manage website chatbots, knowledge sources and agent settings from an MCP client using the Agentkit stdio server. — `★0` · `TypeScript` · `MIT` · `2026-12-28` · `#mcp` `#chatbots` `#typescript`
-- [Coherta](https://github.com/Coherta/cursor) — Review sales campaigns, lead lists and LinkedIn post engagement over a hosted OAuth connection. Requires a Coherta Extended account. — `★0` · `MIT` · `2026-12-28` · `#sales` `#linkedin` `#analytics`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (33)](#browser-web-automation) · [Developer Tools & Code (28)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (34)](#search-rag-knowledge) · [Productivity & SaaS Integrations (11)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (85)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (33)](#browser-web-automation) · [Developer Tools & Code (28)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (34)](#search-rag-knowledge) · [Productivity & SaaS Integrations (12)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (85)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -197,6 +197,7 @@
 - [Notion Mcp Server](https://github.com/makenotion/notion-mcp-server) — Official Notion MCP Server — `★4.8k` · `TypeScript` · `MIT`
 - [Mcp Obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) — MCP server that interacts with Obsidian via the Obsidian rest API community plugin — `★4.6k` · `Python` · `MIT`
 - [Excel Mcp Server](https://github.com/haris-musa/excel-mcp-server) — Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required. — `★4.4k` · `Python` · `MIT` · `#ai` `#automation` `#charts`
+- [Mamba Labs GTM Suite](https://github.com/mambalabsdev/mcp-gtm-suite) — One MCP server that exposes 21 Mamba Labs account intelligence actors on Apify as tools: company identity, firmographics, hiring, tech stack, funding, and ICP scoring. — `★3` · `TypeScript` · `MIT` · `#mcp` `#typescript` `#apify`
 - [Coherta](https://github.com/Coherta/cursor) — Review sales campaigns, lead lists and LinkedIn post engagement over a hosted OAuth connection. Requires a Coherta Extended account. — `★0` · `MIT` · `#sales` `#linkedin` `#analytics`
 - [Eventtia MCP](https://github.com/Eventtia/connect-mcp-server) — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. — `★0` · `MIT` · `#mcp` `#remote-mcp` `#productivity`
 - [PDF Agent by Nova (CIVAI)](https://nova.civai.co/agent/pdf-agent) — Hosted MCP server that turns markdown into a PDF: preview the document first, then generate a downloadable file. Tool calls need a Nova account. — `★0` · `MIT` · [GitHub](https://github.com/civai-technologies/pdf-agent-mcp-by-nova-civai) · `#pdf` `#markdown` `#documents`
@@ -422,4 +423,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **262** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **263** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
