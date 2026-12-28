@@ -1,0 +1,19 @@
+{
+  "name": "ShortsMonkey MCP",
+  "url": "https://www.shortsmonkey.com/en/youtube-mcp",
+  "description": "Read-only remote MCP server for YouTube research. Query regional Shorts charts, search videos by views per subscriber, and analyze a video URL with an account token.",
+  "category": "remote-mcp",
+  "tags": [
+    "youtube",
+    "analytics",
+    "mcp"
+  ],
+  "github": "https://github.com/cuilinhao/youtube-mcp",
+  "submitted_by": "cuilinhao",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-07-13",
+  "stars": 1,
+  "language": "TypeScript"
+}
