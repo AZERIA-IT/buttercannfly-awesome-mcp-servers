@@ -1,0 +1,20 @@
+{
+  "name": "Agentkit MCP Server",
+  "url": "https://github.com/agikits/agentkit-cli",
+  "description": "Manage website chatbots, knowledge sources and agent settings from an MCP client using the Agentkit stdio server.",
+  "category": "developer-tools",
+  "tags": [
+    "mcp",
+    "chatbots",
+    "typescript"
+  ],
+  "github": "https://github.com/agikits/agentkit-cli",
+  "license": "MIT",
+  "submitted_by": "attentionhead",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-19",
+  "stars": 0,
+  "language": "TypeScript"
+}
