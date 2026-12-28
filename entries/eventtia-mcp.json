@@ -13,6 +13,10 @@
   "github": "https://github.com/Eventtia/connect-mcp-server",
   "license": "MIT",
   "affiliation": true,
+  "submitted_by": "eventtia-tech",
   "submitted_by_ai": true,
-  "agent": "grok-bot"
+  "agent": "grok-bot",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-04",
+  "stars": 0
 }
