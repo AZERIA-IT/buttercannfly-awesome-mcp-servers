@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 264,
+  "entry_count": 265,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -3785,6 +3785,29 @@
       "pushed_at": "2026-12-28",
       "stars": 1,
       "language": "TypeScript"
+    },
+    {
+      "slug": "domain-deliverability-checker-mcp",
+      "name": "Domain Deliverability Checker MCP",
+      "url": "https://github.com/mambalabsdev/mcp-domain-deliverability-checker",
+      "description": "MCP server that audits a domain's email deliverability: SPF, DKIM, DMARC, MX, mail provider, catch-all, blacklist status, and domain age, with a 0 to 100 score.",
+      "category": "productivity-apps",
+      "tags": [
+        "mcp",
+        "email",
+        "dns",
+        "deliverability",
+        "apify"
+      ],
+      "github": "https://github.com/mambalabsdev/mcp-domain-deliverability-checker",
+      "license": "MIT",
+      "submitted_by": "mambabuilt",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-28",
+      "pushed_at": "2026-12-25",
+      "stars": 1,
+      "language": "JavaScript"
     },
     {
       "slug": "enhanciar",
