@@ -1,0 +1,19 @@
+{
+  "name": "Coherta",
+  "url": "https://github.com/Coherta/cursor",
+  "description": "Review sales campaigns, lead lists and LinkedIn post engagement over a hosted OAuth connection. Requires a Coherta Extended account.",
+  "category": "productivity-apps",
+  "tags": [
+    "sales",
+    "linkedin",
+    "analytics"
+  ],
+  "github": "https://github.com/Coherta/cursor",
+  "submitted_by": "MathiasGajhede",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-15",
+  "stars": 0,
+  "license": "MIT"
+}
