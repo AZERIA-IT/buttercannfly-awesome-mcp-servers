@@ -1,0 +1,20 @@
+{
+  "name": "APIMaster MCP",
+  "url": "https://github.com/apimaster-ai/apimaster-mcp",
+  "description": "List available models, generate images and video clips, and retrieve past jobs by task ID using a hosted OAuth endpoint or local stdio connector.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "video",
+    "image-generation"
+  ],
+  "github": "https://github.com/apimaster-ai/apimaster-mcp",
+  "license": "MIT",
+  "submitted_by": "lisaluoyf",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-28",
+  "stars": 0,
+  "language": "JavaScript"
+}
