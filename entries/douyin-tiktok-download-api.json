@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
   "license": "Apache-2.0",
-  "stars": 22046,
+  "stars": 22197,
   "language": "Python",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-25",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 22046,
+  "stars_delta_7d": 151,
+  "checked_at": "2026-12-28"
 }

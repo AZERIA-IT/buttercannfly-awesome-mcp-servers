@@ -10,11 +10,14 @@
     "flutter"
   ],
   "github": "https://github.com/bostrot/wslmanager",
-  "stars": 4104,
+  "stars": 4116,
   "language": "Dart",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 4104,
+  "stars_delta_7d": 12,
+  "checked_at": "2026-12-28"
 }

@@ -8,11 +8,14 @@
   ],
   "github": "https://github.com/Gentleman-Programming/engram",
   "license": "MIT",
-  "stars": 8636,
+  "stars": 8711,
   "language": "Go",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 8636,
+  "stars_delta_7d": 75,
+  "checked_at": "2026-12-28"
 }

@@ -10,11 +10,14 @@
     "claude-code"
   ],
   "github": "https://github.com/Minglink/dsh-infinite-gen-5",
-  "stars": 5192,
+  "stars": 5422,
   "language": "JavaScript",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-22",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 5192,
+  "stars_delta_7d": 230,
+  "checked_at": "2026-12-28"
 }

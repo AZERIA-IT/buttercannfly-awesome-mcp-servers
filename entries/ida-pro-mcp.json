@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/mrexodia/ida-pro-mcp",
   "license": "MIT",
-  "stars": 13831,
+  "stars": 13884,
   "language": "Python",
   "pushed_at": "2026-12-02",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 13831,
+  "stars_delta_7d": 53,
+  "checked_at": "2026-12-28"
 }

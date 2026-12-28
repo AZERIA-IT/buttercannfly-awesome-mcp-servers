@@ -10,11 +10,14 @@
     "claude"
   ],
   "github": "https://github.com/KnockOutEZ/wigolo",
-  "stars": 5721,
+  "stars": 5752,
   "language": "TypeScript",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 5721,
+  "stars_delta_7d": 31,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/JoeanAmier/XHS-Downloader",
   "license": "GPL-3.0",
-  "stars": 13714,
+  "stars": 13790,
   "language": "JavaScript",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 13714,
+  "stars_delta_7d": 76,
+  "checked_at": "2026-12-28"
 }

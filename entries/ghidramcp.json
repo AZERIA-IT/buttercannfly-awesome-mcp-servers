@@ -5,11 +5,14 @@
   "category": "other",
   "github": "https://github.com/LaurieWired/GhidraMCP",
   "license": "Apache-2.0",
-  "stars": 12361,
+  "stars": 12417,
   "language": "Java",
   "pushed_at": "2026-10-10",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 12361,
+  "stars_delta_7d": 56,
+  "checked_at": "2026-12-28"
 }

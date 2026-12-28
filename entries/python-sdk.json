@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/modelcontextprotocol/python-sdk",
   "license": "MIT",
-  "stars": 25199,
+  "stars": 25296,
   "language": "Python",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-23",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 25199,
+  "stars_delta_7d": 97,
+  "checked_at": "2026-12-28"
 }

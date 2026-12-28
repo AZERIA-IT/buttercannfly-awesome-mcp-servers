@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/antvis/mcp-server-chart",
   "license": "MIT",
-  "stars": 4446,
+  "stars": 4455,
   "language": "TypeScript",
-  "pushed_at": "2026-08-27",
+  "pushed_at": "2026-12-25",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 4446,
+  "stars_delta_7d": 9,
+  "checked_at": "2026-12-28"
 }

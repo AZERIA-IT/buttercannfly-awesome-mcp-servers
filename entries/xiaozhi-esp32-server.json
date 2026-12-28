@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
   "license": "MIT",
-  "stars": 11640,
-  "language": "JavaScript",
-  "pushed_at": "2026-12-18",
+  "stars": 11737,
+  "language": "Java",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 11640,
+  "stars_delta_7d": 97,
+  "checked_at": "2026-12-28"
 }

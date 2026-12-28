@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/getsentry/MobileBuildMCP",
   "license": "MIT",
-  "stars": 6678,
+  "stars": 6695,
   "language": "TypeScript",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-23",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 6678,
+  "stars_delta_7d": 17,
+  "checked_at": "2026-12-28"
 }

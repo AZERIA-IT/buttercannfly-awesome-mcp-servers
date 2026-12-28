@@ -311,13 +311,16 @@
       ],
       "github": "https://github.com/sansan0/TrendRadar",
       "license": "GPL-3.0",
-      "stars": 64487,
+      "stars": 64899,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 64487,
+      "stars_delta_7d": 412,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "chrome-devtools-mcp",
@@ -527,13 +530,16 @@
         "claude"
       ],
       "github": "https://github.com/oraios/serena",
-      "stars": 32419,
+      "stars": 32582,
       "language": "Python",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 32419,
+      "stars_delta_7d": 163,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "gpt-researcher",
@@ -658,13 +664,16 @@
         "ai-agents-framework"
       ],
       "github": "https://github.com/activepieces/activepieces",
-      "stars": 26185,
+      "stars": 26349,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 26185,
+      "stars_delta_7d": 164,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "python-sdk",
@@ -680,13 +689,16 @@
       ],
       "github": "https://github.com/modelcontextprotocol/python-sdk",
       "license": "MIT",
-      "stars": 25199,
+      "stars": 25296,
       "language": "Python",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 25199,
+      "stars_delta_7d": 97,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "autoclip",
@@ -768,13 +780,16 @@
       ],
       "github": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
       "license": "Apache-2.0",
-      "stars": 22046,
+      "stars": 22197,
       "language": "Python",
-      "pushed_at": "2026-12-06",
+      "pushed_at": "2026-12-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 22046,
+      "stars_delta_7d": 151,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "apify-mcp-server",
@@ -894,13 +909,16 @@
       "category": "clients-sdks",
       "github": "https://github.com/google-labs-code/stitch-skills",
       "license": "Apache-2.0",
-      "stars": 18611,
+      "stars": 19109,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 18611,
+      "stars_delta_7d": 498,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mcp-for-beginners",
@@ -1012,6 +1030,31 @@
       "added_at": "2026-12-19"
     },
     {
+      "slug": "hexstrike-ai",
+      "name": "Hexstrike Ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation,...",
+      "category": "cloud-devops",
+      "tags": [
+        "0x4m4",
+        "ai",
+        "ai-agents",
+        "ai-cybersecurity"
+      ],
+      "github": "https://github.com/0x4m4/hexstrike-ai",
+      "license": "MIT",
+      "stars": 17058,
+      "language": "Python",
+      "pushed_at": "2026-08-03",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 16218,
+      "stars_delta_7d": 840,
+      "checked_at": "2026-12-28"
+    },
+    {
       "slug": "trigger-dev",
       "name": "trigger.dev",
       "url": "https://github.com/triggerdotdev/trigger.dev",
@@ -1025,13 +1068,41 @@
       ],
       "github": "https://github.com/triggerdotdev/trigger.dev",
       "license": "Apache-2.0",
-      "stars": 16982,
+      "stars": 17029,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 16982,
+      "stars_delta_7d": 47,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "trek",
+      "name": "TREK",
+      "url": "https://github.com/liketrek/TREK",
+      "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
+      "category": "search-knowledge",
+      "tags": [
+        "budget-tracker",
+        "collaborative",
+        "docker",
+        "itinerary"
+      ],
+      "github": "https://github.com/liketrek/TREK",
+      "license": "AGPL-3.0",
+      "stars": 16642,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-27",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 16438,
+      "stars_delta_7d": 204,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "figma-context-mcp",
@@ -1056,28 +1127,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "trek",
-      "name": "TREK",
-      "url": "https://github.com/liketrek/TREK",
-      "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
-      "category": "search-knowledge",
-      "tags": [
-        "budget-tracker",
-        "collaborative",
-        "docker",
-        "itinerary"
-      ],
-      "github": "https://github.com/liketrek/TREK",
-      "license": "AGPL-3.0",
-      "stars": 16438,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-18",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "docker-android",
       "name": "Docker Android",
       "url": "https://github.com/budtmo/docker-android",
@@ -1093,28 +1142,6 @@
       "stars": 16324,
       "language": "Python",
       "pushed_at": "2026-12-21",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "hexstrike-ai",
-      "name": "Hexstrike Ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation,...",
-      "category": "cloud-devops",
-      "tags": [
-        "0x4m4",
-        "ai",
-        "ai-agents",
-        "ai-cybersecurity"
-      ],
-      "github": "https://github.com/0x4m4/hexstrike-ai",
-      "license": "MIT",
-      "stars": 16218,
-      "language": "Python",
-      "pushed_at": "2026-08-03",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
@@ -1178,13 +1205,16 @@
       ],
       "github": "https://github.com/yusufkaraaslan/Skill_Seekers",
       "license": "MIT",
-      "stars": 15538,
+      "stars": 15572,
       "language": "Python",
       "pushed_at": "2026-12-16",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 15538,
+      "stars_delta_7d": 34,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "omniget",
@@ -1222,13 +1252,16 @@
       ],
       "github": "https://github.com/OpenByteInc/QuantDinger",
       "license": "Apache-2.0",
-      "stars": 14515,
+      "stars": 14717,
       "language": "Python",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 14515,
+      "stars_delta_7d": 202,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "typescript-sdk",
@@ -1265,13 +1298,16 @@
       ],
       "github": "https://github.com/mrexodia/ida-pro-mcp",
       "license": "MIT",
-      "stars": 13831,
+      "stars": 13884,
       "language": "Python",
       "pushed_at": "2026-12-02",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 13831,
+      "stars_delta_7d": 53,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "xhs-downloader",
@@ -1287,13 +1323,16 @@
       ],
       "github": "https://github.com/JoeanAmier/XHS-Downloader",
       "license": "GPL-3.0",
-      "stars": 13714,
+      "stars": 13790,
       "language": "JavaScript",
-      "pushed_at": "2026-12-12",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 13714,
+      "stars_delta_7d": 76,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "nightingale",
@@ -1331,13 +1370,16 @@
       ],
       "github": "https://github.com/CursorTouch/Windows-MCP",
       "license": "MIT",
-      "stars": 13122,
+      "stars": 13290,
       "language": "Python",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 13122,
+      "stars_delta_7d": 168,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "open-seo-mcp-claude-skills",
@@ -1353,13 +1395,16 @@
       ],
       "github": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
       "license": "MIT",
-      "stars": 13083,
+      "stars": 13192,
       "language": "Shell",
       "pushed_at": "2026-12-03",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 13083,
+      "stars_delta_7d": 109,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ghidramcp",
@@ -1369,13 +1414,16 @@
       "category": "other",
       "github": "https://github.com/LaurieWired/GhidraMCP",
       "license": "Apache-2.0",
-      "stars": 12361,
+      "stars": 12417,
       "language": "Java",
       "pushed_at": "2026-10-10",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 12361,
+      "stars_delta_7d": 56,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "nginx-ui",
@@ -1406,13 +1454,16 @@
       "description": "The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.",
       "category": "cloud-devops",
       "github": "https://github.com/BeehiveInnovations/pal-mcp-server",
-      "stars": 11928,
+      "stars": 11937,
       "language": "Python",
       "pushed_at": "2026-11-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 11928,
+      "stars_delta_7d": 9,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "trail-code",
@@ -1450,13 +1501,16 @@
       ],
       "github": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
       "license": "MIT",
-      "stars": 11640,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-18",
+      "stars": 11737,
+      "language": "Java",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 11640,
+      "stars_delta_7d": 97,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "inspector",
@@ -1478,6 +1532,31 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "drawio-skill",
+      "name": "Drawio Skill",
+      "url": "https://github.com/Agents365-ai/drawio-skill",
+      "description": "Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync,...",
+      "category": "databases-storage",
+      "tags": [
+        "agent-skills",
+        "architecture",
+        "architecture-diagram",
+        "asyncapi"
+      ],
+      "github": "https://github.com/Agents365-ai/drawio-skill",
+      "license": "MIT",
+      "stars": 11520,
+      "language": "Python",
+      "pushed_at": "2026-12-26",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 11354,
+      "stars_delta_7d": 166,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mobile-mcp",
@@ -1502,26 +1581,29 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "drawio-skill",
-      "name": "Drawio Skill",
-      "url": "https://github.com/Agents365-ai/drawio-skill",
-      "description": "Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync,...",
-      "category": "databases-storage",
+      "slug": "mcp-use",
+      "name": "Mcp Use",
+      "url": "https://github.com/mcp-use/mcp-use",
+      "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
+      "category": "remote-mcp",
       "tags": [
-        "agent-skills",
-        "architecture",
-        "architecture-diagram",
-        "asyncapi"
+        "agent-plugins",
+        "agentic-framework",
+        "ai",
+        "apps-sdk"
       ],
-      "github": "https://github.com/Agents365-ai/drawio-skill",
+      "github": "https://github.com/mcp-use/mcp-use",
       "license": "MIT",
-      "stars": 11354,
-      "language": "Python",
-      "pushed_at": "2026-12-18",
+      "stars": 11112,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 11087,
+      "stars_delta_7d": 25,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "f-ck-data-brokers",
@@ -1543,29 +1625,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "mcp-use",
-      "name": "Mcp Use",
-      "url": "https://github.com/mcp-use/mcp-use",
-      "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
-      "category": "remote-mcp",
-      "tags": [
-        "agent-plugins",
-        "agentic-framework",
-        "ai",
-        "apps-sdk"
-      ],
-      "github": "https://github.com/mcp-use/mcp-use",
-      "license": "MIT",
-      "stars": 11087,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-18",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "openshorts",
@@ -1624,12 +1685,16 @@
         "claude-marketing-skills"
       ],
       "github": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
-      "stars": 10105,
-      "pushed_at": "2026-12-03",
+      "stars": 10246,
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 10105,
+      "stars_delta_7d": 141,
+      "checked_at": "2026-12-28",
+      "language": "JavaScript"
     },
     {
       "slug": "gentle-ai",
@@ -1689,12 +1754,40 @@
       ],
       "github": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
       "license": "MIT",
-      "stars": 9820,
+      "stars": 9877,
       "pushed_at": "2026-10-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 9820,
+      "stars_delta_7d": 57,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "dashboard-icons",
+      "name": "Dashboard Icons",
+      "url": "https://github.com/homarr-labs/dashboard-icons",
+      "description": "3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.",
+      "category": "cloud-devops",
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "dashboard"
+      ],
+      "github": "https://github.com/homarr-labs/dashboard-icons",
+      "license": "Apache-2.0",
+      "stars": 9349,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-02",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 9296,
+      "stars_delta_7d": 53,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "openstatus",
@@ -1713,28 +1806,6 @@
       "stars": 9322,
       "language": "TypeScript",
       "pushed_at": "2026-12-19",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "dashboard-icons",
-      "name": "Dashboard Icons",
-      "url": "https://github.com/homarr-labs/dashboard-icons",
-      "description": "3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.",
-      "category": "cloud-devops",
-      "tags": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "dashboard"
-      ],
-      "github": "https://github.com/homarr-labs/dashboard-icons",
-      "license": "Apache-2.0",
-      "stars": 9296,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-02",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
@@ -1820,13 +1891,38 @@
       ],
       "github": "https://github.com/firerpa/lamda",
       "license": "MIT",
-      "stars": 8838,
+      "stars": 8849,
       "language": "Python",
       "pushed_at": "2026-12-06",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8838,
+      "stars_delta_7d": 11,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "engram",
+      "name": "engram",
+      "url": "https://github.com/Gentleman-Programming/engram",
+      "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
+      "category": "databases-storage",
+      "tags": [
+        "gentle-shell-package"
+      ],
+      "github": "https://github.com/Gentleman-Programming/engram",
+      "license": "MIT",
+      "stars": 8711,
+      "language": "Go",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 8636,
+      "stars_delta_7d": 75,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "repowise",
@@ -1845,25 +1941,6 @@
       "stars": 8639,
       "language": "Python",
       "pushed_at": "2026-12-19",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "engram",
-      "name": "engram",
-      "url": "https://github.com/Gentleman-Programming/engram",
-      "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
-      "category": "databases-storage",
-      "tags": [
-        "gentle-shell-package"
-      ],
-      "github": "https://github.com/Gentleman-Programming/engram",
-      "license": "MIT",
-      "stars": 8636,
-      "language": "Go",
-      "pushed_at": "2026-12-16",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
@@ -1905,13 +1982,16 @@
       ],
       "github": "https://github.com/devlikeapro/waha",
       "license": "Apache-2.0",
-      "stars": 8133,
+      "stars": 8175,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8133,
+      "stars_delta_7d": 42,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "firecrawl-mcp-server",
@@ -1948,13 +2028,16 @@
         "cms"
       ],
       "github": "https://github.com/webiny/webiny-js",
-      "stars": 8055,
+      "stars": 8054,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8055,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "fast-anything",
@@ -1992,13 +2075,16 @@
       ],
       "github": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
       "license": "CC-BY-SA-4.0",
-      "stars": 7749,
+      "stars": 7793,
       "language": "Python",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7749,
+      "stars_delta_7d": 44,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "registry",
@@ -2033,13 +2119,16 @@
       ],
       "github": "https://github.com/BrowserMCP/mcp",
       "license": "Apache-2.0",
-      "stars": 7524,
+      "stars": 7557,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7524,
+      "stars_delta_7d": 33,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "unstract",
@@ -2077,13 +2166,16 @@
       ],
       "github": "https://github.com/AgentDeskAI/browser-tools-mcp",
       "license": "MIT",
-      "stars": 7349,
+      "stars": 7350,
       "language": "TypeScript",
       "pushed_at": "2026-10-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7349,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "masscode",
@@ -2159,79 +2251,16 @@
       ],
       "github": "https://github.com/kucherenko/jscpd",
       "license": "MIT",
-      "stars": 6725,
+      "stars": 6757,
       "language": "Rust",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "mobilebuildmcp",
-      "name": "MobileBuildMCP",
-      "url": "https://github.com/getsentry/MobileBuildMCP",
-      "description": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
-      "category": "cloud-devops",
-      "tags": [
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "model-context-protocol-s"
-      ],
-      "github": "https://github.com/getsentry/MobileBuildMCP",
-      "license": "MIT",
-      "stars": 6678,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-17",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "semble",
-      "name": "semble",
-      "url": "https://github.com/MinishLab/semble",
-      "description": "Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read",
-      "category": "search-knowledge",
-      "tags": [
-        "agents",
-        "code-search",
-        "embeddings",
-        "mcp"
-      ],
-      "github": "https://github.com/MinishLab/semble",
-      "license": "MIT",
-      "stars": 6576,
-      "language": "Python",
-      "pushed_at": "2026-12-18",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "ghidra-mcp",
-      "name": "Ghidra Mcp",
-      "url": "https://github.com/bethington/ghidra-mcp",
-      "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
-      "category": "cloud-devops",
-      "tags": [
-        "ai",
-        "binary-analysis",
-        "ghidra",
-        "ghidra-extension"
-      ],
-      "github": "https://github.com/bethington/ghidra-mcp",
-      "license": "Apache-2.0",
-      "stars": 6540,
-      "language": "Java",
-      "pushed_at": "2026-12-18",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6725,
+      "stars_delta_7d": 32,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "zotero-mcp",
@@ -2247,13 +2276,91 @@
       ],
       "github": "https://github.com/54yyyu/zotero-mcp",
       "license": "MIT",
-      "stars": 6507,
+      "stars": 6714,
       "language": "Python",
-      "pushed_at": "2026-12-12",
+      "pushed_at": "2026-12-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6507,
+      "stars_delta_7d": 207,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "mobilebuildmcp",
+      "name": "MobileBuildMCP",
+      "url": "https://github.com/getsentry/MobileBuildMCP",
+      "description": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
+      "category": "cloud-devops",
+      "tags": [
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "model-context-protocol-s"
+      ],
+      "github": "https://github.com/getsentry/MobileBuildMCP",
+      "license": "MIT",
+      "stars": 6695,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-23",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 6678,
+      "stars_delta_7d": 17,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "semble",
+      "name": "semble",
+      "url": "https://github.com/MinishLab/semble",
+      "description": "Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read",
+      "category": "search-knowledge",
+      "tags": [
+        "agents",
+        "code-search",
+        "embeddings",
+        "mcp"
+      ],
+      "github": "https://github.com/MinishLab/semble",
+      "license": "MIT",
+      "stars": 6600,
+      "language": "Python",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 6576,
+      "stars_delta_7d": 24,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "ghidra-mcp",
+      "name": "Ghidra Mcp",
+      "url": "https://github.com/bethington/ghidra-mcp",
+      "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
+      "category": "cloud-devops",
+      "tags": [
+        "ai",
+        "binary-analysis",
+        "ghidra",
+        "ghidra-extension"
+      ],
+      "github": "https://github.com/bethington/ghidra-mcp",
+      "license": "Apache-2.0",
+      "stars": 6587,
+      "language": "Java",
+      "pushed_at": "2026-12-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 6540,
+      "stars_delta_7d": 47,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "lemonade",
@@ -2291,13 +2398,16 @@
       ],
       "github": "https://github.com/Q00/ouroboros",
       "license": "MIT",
-      "stars": 6450,
+      "stars": 6466,
       "language": "Python",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6450,
+      "stars_delta_7d": 16,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "autorag",
@@ -2357,13 +2467,16 @@
       ],
       "github": "https://github.com/sooperset/mcp-atlassian",
       "license": "MIT",
-      "stars": 6230,
+      "stars": 6252,
       "language": "Python",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6230,
+      "stars_delta_7d": 22,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "jantt",
@@ -2379,13 +2492,16 @@
       ],
       "github": "https://github.com/AhmadHassan-BTed/Jantt",
       "license": "MIT",
-      "stars": 6221,
+      "stars": 6226,
       "language": "TypeScript",
       "pushed_at": "2026-12-16",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6221,
+      "stars_delta_7d": 5,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mosint",
@@ -2467,13 +2583,16 @@
       ],
       "github": "https://github.com/callstack/agent-device",
       "license": "MIT",
-      "stars": 5811,
+      "stars": 5911,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5811,
+      "stars_delta_7d": 100,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "tabularis",
@@ -2510,13 +2629,16 @@
         "claude"
       ],
       "github": "https://github.com/KnockOutEZ/wigolo",
-      "stars": 5721,
+      "stars": 5752,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5721,
+      "stars_delta_7d": 31,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "peekaboo",
@@ -2563,6 +2685,31 @@
       "added_at": "2026-12-19"
     },
     {
+      "slug": "hyperresearch",
+      "name": "hyperresearch",
+      "url": "https://github.com/jordan-gibbs/hyperresearch",
+      "description": "Convert Claude Code or Codex into the most intelligent Deep Research Agent. Collect, search, and synthesize web research into a persistent, searchable wiki that builds on itself. Hosted API + MCP: hyperresearch.ai",
+      "category": "browser-web",
+      "tags": [
+        "agents",
+        "agentskills",
+        "citations",
+        "claude-code"
+      ],
+      "github": "https://github.com/jordan-gibbs/hyperresearch",
+      "license": "MIT",
+      "stars": 5537,
+      "language": "Python",
+      "pushed_at": "2026-12-08",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 5440,
+      "stars_delta_7d": 97,
+      "checked_at": "2026-12-28"
+    },
+    {
       "slug": "code-graph-rag",
       "name": "Code Graph Rag",
       "url": "https://github.com/vitali87/code-graph-rag",
@@ -2585,28 +2732,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "hyperresearch",
-      "name": "hyperresearch",
-      "url": "https://github.com/jordan-gibbs/hyperresearch",
-      "description": "Convert Claude Code or Codex into the most intelligent Deep Research Agent. Collect, search, and synthesize web research into a persistent, searchable wiki that builds on itself. Hosted API + MCP: hyperresearch.ai",
-      "category": "browser-web",
-      "tags": [
-        "agents",
-        "agentskills",
-        "citations",
-        "claude-code"
-      ],
-      "github": "https://github.com/jordan-gibbs/hyperresearch",
-      "license": "MIT",
-      "stars": 5440,
-      "language": "Python",
-      "pushed_at": "2026-12-08",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "tradingmcp",
       "name": "tradingmcp",
       "url": "https://github.com/atilaahmettaner/tradingmcp",
@@ -2620,13 +2745,16 @@
       ],
       "github": "https://github.com/atilaahmettaner/tradingmcp",
       "license": "MIT",
-      "stars": 5422,
+      "stars": 5436,
       "language": "Python",
       "pushed_at": "2026-12-06",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5422,
+      "stars_delta_7d": 14,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "design-extract",
@@ -2642,13 +2770,40 @@
       ],
       "github": "https://github.com/Manavarya09/design-extract",
       "license": "MIT",
-      "stars": 5377,
+      "stars": 5435,
       "language": "JavaScript",
       "pushed_at": "2026-12-09",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5377,
+      "stars_delta_7d": 58,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "dsh-infinite-gen-5",
+      "name": "Dsh Infinite Gen 5",
+      "url": "https://github.com/Minglink/dsh-infinite-gen-5",
+      "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agent",
+        "antigravity",
+        "binary-analysis",
+        "claude-code"
+      ],
+      "github": "https://github.com/Minglink/dsh-infinite-gen-5",
+      "stars": 5422,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-22",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 5192,
+      "stars_delta_7d": 230,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "exa-mcp-server",
@@ -2707,34 +2862,16 @@
       ],
       "github": "https://github.com/arxhr007/Aliens_eye",
       "license": "MIT",
-      "stars": 5283,
+      "stars": 5332,
       "language": "Python",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "dsh-infinite-gen-5",
-      "name": "Dsh Infinite Gen 5",
-      "url": "https://github.com/Minglink/dsh-infinite-gen-5",
-      "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
-      "category": "developer-tools",
-      "tags": [
-        "ai-agent",
-        "antigravity",
-        "binary-analysis",
-        "claude-code"
-      ],
-      "github": "https://github.com/Minglink/dsh-infinite-gen-5",
-      "stars": 5192,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-16",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5283,
+      "stars_delta_7d": 49,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "jobspy",
@@ -2750,13 +2887,16 @@
       ],
       "github": "https://github.com/speedyapply/JobSpy",
       "license": "MIT",
-      "stars": 5106,
+      "stars": 5209,
       "language": "Python",
-      "pushed_at": "2026-11-20",
+      "pushed_at": "2026-12-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5106,
+      "stars_delta_7d": 103,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "whodb",
@@ -2875,13 +3015,16 @@
       "category": "productivity-apps",
       "github": "https://github.com/makenotion/notion-mcp-server",
       "license": "MIT",
-      "stars": 4758,
+      "stars": 4761,
       "language": "TypeScript",
       "pushed_at": "2026-12-18",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4758,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mcp-obsidian",
@@ -2891,13 +3034,16 @@
       "category": "productivity-apps",
       "github": "https://github.com/MarkusPfundstein/mcp-obsidian",
       "license": "MIT",
-      "stars": 4590,
+      "stars": 4593,
       "language": "Python",
       "pushed_at": "2026-08-31",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4590,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "cloudflare-mcp-server",
@@ -2956,13 +3102,16 @@
       ],
       "github": "https://github.com/CodeGraphContext/CodeGraphContext",
       "license": "MIT",
-      "stars": 4499,
+      "stars": 4514,
       "language": "Python",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4499,
+      "stars_delta_7d": 15,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "radar",
@@ -3000,13 +3149,16 @@
       ],
       "github": "https://github.com/antvis/mcp-server-chart",
       "license": "MIT",
-      "stars": 4446,
+      "stars": 4455,
       "language": "TypeScript",
-      "pushed_at": "2026-08-27",
+      "pushed_at": "2026-12-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4446,
+      "stars_delta_7d": 9,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "excel-mcp-server",
@@ -3060,13 +3212,16 @@
       "category": "browser-web",
       "github": "https://github.com/Pimzino/spec-workflow-mcp",
       "license": "GPL-3.0",
-      "stars": 4304,
+      "stars": 4303,
       "language": "TypeScript",
       "pushed_at": "2026-07-03",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4304,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "godot-ai",
@@ -3104,13 +3259,16 @@
       ],
       "github": "https://github.com/bytebase/dbhub",
       "license": "MIT",
-      "stars": 4169,
+      "stars": 4210,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4169,
+      "stars_delta_7d": 41,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "wslmanager",
@@ -3125,13 +3283,41 @@
         "flutter"
       ],
       "github": "https://github.com/bostrot/wslmanager",
-      "stars": 4104,
+      "stars": 4116,
       "language": "Dart",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4104,
+      "stars_delta_7d": 12,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "google-analytics-mcp",
+      "name": "Google Analytics Mcp",
+      "url": "https://github.com/googleanalytics/google-analytics-mcp",
+      "description": "MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a...",
+      "category": "developer-tools",
+      "tags": [
+        "ai-agents",
+        "analytics",
+        "claude",
+        "ga4"
+      ],
+      "github": "https://github.com/googleanalytics/google-analytics-mcp",
+      "license": "Apache-2.0",
+      "stars": 4065,
+      "language": "Python",
+      "pushed_at": "2026-12-21",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 4027,
+      "stars_delta_7d": 38,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "freehire",
@@ -3150,28 +3336,6 @@
       "stars": 4052,
       "language": "Go",
       "pushed_at": "2026-12-19",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "google-analytics-mcp",
-      "name": "Google Analytics Mcp",
-      "url": "https://github.com/googleanalytics/google-analytics-mcp",
-      "description": "MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a...",
-      "category": "developer-tools",
-      "tags": [
-        "ai-agents",
-        "analytics",
-        "claude",
-        "ga4"
-      ],
-      "github": "https://github.com/googleanalytics/google-analytics-mcp",
-      "license": "Apache-2.0",
-      "stars": 4027,
-      "language": "Python",
-      "pushed_at": "2026-12-14",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
@@ -3213,13 +3377,16 @@
       ],
       "github": "https://github.com/Mouseww/anything-analyzer",
       "license": "Apache-2.0",
-      "stars": 3997,
+      "stars": 4014,
       "language": "TypeScript",
       "pushed_at": "2026-12-11",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3997,
+      "stars_delta_7d": 17,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "redamon",
@@ -3235,13 +3402,16 @@
       ],
       "github": "https://github.com/samugit83/redamon",
       "license": "MIT",
-      "stars": 3846,
+      "stars": 3983,
       "language": "Python",
       "pushed_at": "2026-12-18",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3846,
+      "stars_delta_7d": 137,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "archlang",
@@ -3463,7 +3633,8 @@
       "added_at": "2026-12-25",
       "pushed_at": "2026-12-25",
       "stars": 10,
-      "language": "Python"
+      "language": "Python",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ai-k-stock-data",
@@ -3534,7 +3705,8 @@
       "added_at": "2026-12-24",
       "pushed_at": "2026-12-23",
       "stars": 4,
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mamba-labs-gtm-suite",
@@ -3583,7 +3755,8 @@
       "stars": 2,
       "language": "TypeScript",
       "verified_badge": true,
-      "badge_verified_at": "2026-12-26"
+      "badge_verified_at": "2026-12-26",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "apidly-mcp",
@@ -3624,7 +3797,8 @@
       "agent": "claude-code",
       "added_at": "2026-12-25",
       "pushed_at": "2026-12-25",
-      "stars": 2
+      "stars": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "plugmcp-directory-mcp",
@@ -3647,7 +3821,8 @@
       "pushed_at": "2026-12-05",
       "stars": 2,
       "language": "JavaScript",
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "tokportal",
@@ -3692,9 +3867,10 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-21",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-22",
       "stars": 1,
-      "language": "Python"
+      "language": "Python",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "bereach",
@@ -3717,7 +3893,8 @@
       "agent": "claude-code",
       "added_at": "2026-12-22",
       "pushed_at": "2026-11-20",
-      "stars": 1
+      "stars": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "bulkpublish",
@@ -3738,7 +3915,8 @@
       "submitted_by_ai": false,
       "added_at": "2026-12-22",
       "pushed_at": "2026-12-15",
-      "stars": 1
+      "stars": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "carsxe-mcp-server",
@@ -3784,7 +3962,8 @@
       "added_at": "2026-12-28",
       "pushed_at": "2026-12-28",
       "stars": 1,
-      "language": "TypeScript"
+      "language": "TypeScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "domain-deliverability-checker-mcp",
@@ -3830,7 +4009,8 @@
       "added_at": "2026-12-28",
       "pushed_at": "2026-12-14",
       "stars": 1,
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "lamsa-agent",
@@ -3894,10 +4074,11 @@
       "submitted_by": "dimaPaperClip",
       "submitted_by_ai": true,
       "added_at": "2026-12-24",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-27",
       "stars": 1,
       "language": "JavaScript",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "shortsmonkey-mcp",
@@ -3917,7 +4098,8 @@
       "added_at": "2026-12-28",
       "pushed_at": "2026-07-13",
       "stars": 1,
-      "language": "TypeScript"
+      "language": "TypeScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "stepthrough-saas-directory-mcp",
@@ -3964,7 +4146,8 @@
       "agent": "claude-code",
       "added_at": "2026-12-23",
       "pushed_at": "2026-12-06",
-      "stars": 1
+      "stars": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "vimplement-mcp-toolkit",
@@ -4008,9 +4191,10 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-22",
-      "pushed_at": "2026-11-12",
+      "pushed_at": "2026-12-25",
       "stars": 0,
-      "language": "TypeScript"
+      "language": "TypeScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "agentguard-alpha402",
@@ -4033,7 +4217,8 @@
       "added_at": "2026-12-27",
       "pushed_at": "2026-12-27",
       "stars": 0,
-      "language": "Python"
+      "language": "Python",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "agentkit-mcp-server",
@@ -4075,9 +4260,10 @@
       "submitted_by_ai": true,
       "agent": "grok-bot",
       "added_at": "2026-12-22",
-      "pushed_at": "2026-12-09",
+      "pushed_at": "2026-12-23",
       "stars": 0,
-      "language": "Python"
+      "language": "Python",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "autotouch-ai-mcp",
@@ -4099,7 +4285,8 @@
       "added_at": "2026-12-23",
       "pushed_at": "2026-12-16",
       "stars": 0,
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "awesome-directory-mcp",
@@ -4164,7 +4351,8 @@
       "added_at": "2026-12-24",
       "pushed_at": "2026-11-20",
       "stars": 0,
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "claytoncyber-mcp",
@@ -4187,7 +4375,8 @@
       "agent": "antigravity",
       "added_at": "2026-12-23",
       "pushed_at": "2026-12-23",
-      "stars": 0
+      "stars": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "coherta",
@@ -4207,7 +4396,8 @@
       "added_at": "2026-12-28",
       "pushed_at": "2026-12-15",
       "stars": 0,
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "corehu-gpu-cloud",
@@ -4229,7 +4419,8 @@
       "agent": "claude-code",
       "added_at": "2026-12-24",
       "pushed_at": "2026-12-23",
-      "stars": 0
+      "stars": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "daftipul-gtm-rag-workflows",
@@ -4277,7 +4468,8 @@
       "added_at": "2026-12-22",
       "pushed_at": "2026-12-22",
       "stars": 0,
-      "language": "TypeScript"
+      "language": "TypeScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "eventtia-mcp",
@@ -4300,7 +4492,8 @@
       "agent": "grok-bot",
       "added_at": "2026-12-28",
       "pushed_at": "2026-12-04",
-      "stars": 0
+      "stars": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "faba-mcp",
@@ -4326,7 +4519,8 @@
       "stars": 0,
       "language": "Python",
       "verified_badge": true,
-      "badge_verified_at": "2026-12-28"
+      "badge_verified_at": "2026-12-28",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "fieldgrid",
@@ -4349,7 +4543,8 @@
       "added_at": "2026-12-27",
       "pushed_at": "2026-12-27",
       "stars": 0,
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "fine-goods-gift-catalog",
@@ -4394,7 +4589,8 @@
       "pushed_at": "2026-12-19",
       "stars": 0,
       "language": "Python",
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "leadsets-mcp-server",
@@ -4417,7 +4613,8 @@
       "added_at": "2026-12-22",
       "pushed_at": "2026-12-07",
       "stars": 0,
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "loopguard",
@@ -4574,9 +4771,10 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-21",
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-25",
       "stars": 0,
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "neulume-ocr-mcp",
@@ -4644,7 +4842,8 @@
       "pushed_at": "2026-12-10",
       "stars": 0,
       "language": "JavaScript",
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pathmint",
@@ -4667,7 +4866,8 @@
       "added_at": "2026-12-22",
       "pushed_at": "2026-12-22",
       "stars": 0,
-      "language": "TypeScript"
+      "language": "TypeScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pdf-agent-by-nova-civai",
@@ -4686,7 +4886,8 @@
       "added_at": "2026-12-24",
       "pushed_at": "2026-11-20",
       "stars": 0,
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pinnfeed",
@@ -4707,7 +4908,8 @@
       "submitted_by_ai": false,
       "added_at": "2026-12-26",
       "pushed_at": "2026-12-08",
-      "stars": 0
+      "stars": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pipedream-to-n8n-migration-mcp",
@@ -4753,10 +4955,11 @@
       "submitted_by_ai": true,
       "agent": "hermes",
       "added_at": "2026-12-23",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-23",
       "stars": 0,
       "verified_badge": true,
-      "badge_verified_at": "2026-12-23"
+      "badge_verified_at": "2026-12-23",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "regulatory-recall-mcp",
@@ -4804,7 +5007,8 @@
       "pushed_at": "2026-12-18",
       "stars": 0,
       "language": "JavaScript",
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "runningcompass",
@@ -4826,7 +5030,8 @@
       "added_at": "2026-12-25",
       "pushed_at": "2026-12-14",
       "stars": 0,
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "safecli",
@@ -4959,7 +5164,8 @@
       "agent": "grok-bot",
       "added_at": "2026-12-24",
       "pushed_at": "2026-12-18",
-      "stars": 0
+      "stars": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "spriteai-mcp-server",
@@ -5119,7 +5325,8 @@
       "agent": "antigravity",
       "added_at": "2026-12-26",
       "pushed_at": "2026-12-13",
-      "stars": 0
+      "stars": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "veselo-mcp",
@@ -5227,7 +5434,8 @@
       "submitted_by": "elfbrg",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-27"
+      "added_at": "2026-12-27",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "a7s-analytics",
@@ -5247,7 +5455,8 @@
       "submitted_by": "liuxiaopai-ai",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-23"
+      "added_at": "2026-12-23",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "adspy",
@@ -5266,7 +5475,8 @@
       "submitted_by": "gaultier-1337",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-21"
+      "added_at": "2026-12-21",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "agencyx",
@@ -5286,7 +5496,8 @@
       "submitted_by": "kb-innovibe",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-27"
+      "added_at": "2026-12-27",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ai-fusion-one",
@@ -5304,7 +5515,8 @@
       "submitted_by": "aifusionone",
       "submitted_by_ai": true,
       "agent": "grok-bot",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "all-ai-forms",
@@ -5322,7 +5534,8 @@
       "submitted_by": "aifusionone",
       "submitted_by_ai": true,
       "agent": "grok-bot",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "b2b-influencers-mcp",
@@ -5341,7 +5554,8 @@
       "submitted_by": "timkeeeeeen",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-21"
+      "added_at": "2026-12-21",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "baywick-property-market",
@@ -5358,7 +5572,8 @@
       "submitted_by": "gaurangtorvekar",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-25"
+      "added_at": "2026-12-25",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "bitpont-mcp",
@@ -5377,7 +5592,8 @@
       "submitted_by": "bitpont",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "cbam-calculator",
@@ -5396,7 +5612,8 @@
       "submitted_by": "XLSV777",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-26"
+      "added_at": "2026-12-26",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "corpusiq-corpusiq",
@@ -5413,7 +5630,8 @@
       "submitted_by": "Ben-Home",
       "submitted_by_ai": true,
       "agent": "hermes",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "corpusiq",
@@ -5430,7 +5648,8 @@
       "submitted_by": "Ben-Home",
       "submitted_by_ai": true,
       "agent": "hermes",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "firstsales-mcp-server",
@@ -5449,7 +5668,8 @@
       "submitted_by": "uditgoenka",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "forbidden-peach",
@@ -5459,7 +5679,8 @@
       "category": "clients-sdks",
       "submitted_by": "forbiddenpeach",
       "submitted_by_ai": false,
-      "added_at": "2026-12-25"
+      "added_at": "2026-12-25",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "improvado-mcp",
@@ -5477,7 +5698,8 @@
       "submitted_by": "kommaks-i",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "inbox-esim",
@@ -5497,7 +5719,8 @@
       "submitted_by": "grnbtqdbyx-create",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "instaseer-mcp",
@@ -5514,7 +5737,8 @@
       "submitted_by": "singaporeandurian",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "iptorch",
@@ -5532,7 +5756,8 @@
       "affiliation": true,
       "submitted_by": "NimoRotem",
       "submitted_by_ai": false,
-      "added_at": "2026-12-27"
+      "added_at": "2026-12-27",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "maestro-ad-library-mcp",
@@ -5551,7 +5776,8 @@
       "submitted_by": "timkeeeeeen",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "marly-studio",
@@ -5570,7 +5796,8 @@
       "submitted_by": "waxeye7",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-27"
+      "added_at": "2026-12-27",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "martllm",
@@ -5589,7 +5816,8 @@
       "submitted_by": "al-global-tech",
       "submitted_by_ai": true,
       "agent": "openbot",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "moon-catcher-wire",
@@ -5607,7 +5835,8 @@
       "affiliation": true,
       "submitted_by": "ainewfeed1",
       "submitted_by_ai": false,
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "oddiseuswire",
@@ -5625,7 +5854,8 @@
       "submitted_by": "AiEnjoyerrrr81",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-25"
+      "added_at": "2026-12-25",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "overchat",
@@ -5644,7 +5874,8 @@
       "submitted_by": "whitespaceship",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-27"
+      "added_at": "2026-12-27",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "peeve",
@@ -5660,7 +5891,8 @@
       ],
       "submitted_by": "asveloper",
       "submitted_by_ai": false,
-      "added_at": "2026-12-21"
+      "added_at": "2026-12-21",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "redcopilot",
@@ -5680,7 +5912,8 @@
       "submitted_by": "certifiedkarma",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-23"
+      "added_at": "2026-12-23",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "supplemental-eu-food-law-mcp",

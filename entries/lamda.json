@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/firerpa/lamda",
   "license": "MIT",
-  "stars": 8838,
+  "stars": 8849,
   "language": "Python",
   "pushed_at": "2026-12-06",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 8838,
+  "stars_delta_7d": 11,
+  "checked_at": "2026-12-28"
 }

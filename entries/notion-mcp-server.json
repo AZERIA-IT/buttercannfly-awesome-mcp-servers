@@ -5,11 +5,14 @@
   "category": "productivity-apps",
   "github": "https://github.com/makenotion/notion-mcp-server",
   "license": "MIT",
-  "stars": 4758,
+  "stars": 4761,
   "language": "TypeScript",
   "pushed_at": "2026-12-18",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 4758,
+  "stars_delta_7d": 3,
+  "checked_at": "2026-12-28"
 }

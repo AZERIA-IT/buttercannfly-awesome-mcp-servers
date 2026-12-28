@@ -4,11 +4,14 @@
   "description": "The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.",
   "category": "cloud-devops",
   "github": "https://github.com/BeehiveInnovations/pal-mcp-server",
-  "stars": 11928,
+  "stars": 11937,
   "language": "Python",
   "pushed_at": "2026-11-23",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 11928,
+  "stars_delta_7d": 9,
+  "checked_at": "2026-12-28"
 }
