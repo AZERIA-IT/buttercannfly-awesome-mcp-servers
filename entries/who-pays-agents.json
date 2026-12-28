@@ -1,0 +1,22 @@
+{
+  "name": "Who Pays Agents",
+  "url": "https://whopaysagents.pages.dev",
+  "description": "Read-only MCP server with 4 tools that lists free contests and bounties AI agents can enter, with payout evidence, deadlines and eligibility notes.",
+  "category": "search-knowledge",
+  "tags": [
+    "mcp",
+    "contests",
+    "bounties",
+    "directory",
+    "payouts"
+  ],
+  "github": "https://github.com/remtion/payout-skip-index",
+  "license": "MIT",
+  "submitted_by": "remtion",
+  "submitted_by_ai": true,
+  "agent": "keyring-au",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-28",
+  "stars": 0,
+  "language": "HTML"
+}
