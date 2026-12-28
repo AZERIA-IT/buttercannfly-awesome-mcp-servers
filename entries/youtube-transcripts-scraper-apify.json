@@ -1,0 +1,16 @@
+{
+  "name": "YouTube Transcripts Scraper (Apify)",
+  "url": "https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts",
+  "description": "Hosted MCP that returns YouTube video transcripts and captions as plain or timestamped text for search and RAG.",
+  "category": "search-knowledge",
+  "tags": [
+    "mcp",
+    "youtube",
+    "transcripts",
+    "rag"
+  ],
+  "affiliation": true,
+  "submitted_by": "johnisanerd",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-28"
+}

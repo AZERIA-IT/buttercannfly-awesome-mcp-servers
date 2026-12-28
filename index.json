@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 266,
+  "entry_count": 267,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -6022,6 +6022,23 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-24"
+    },
+    {
+      "slug": "youtube-transcripts-scraper-apify",
+      "name": "YouTube Transcripts Scraper (Apify)",
+      "url": "https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts",
+      "description": "Hosted MCP that returns YouTube video transcripts and captions as plain or timestamped text for search and RAG.",
+      "category": "search-knowledge",
+      "tags": [
+        "mcp",
+        "youtube",
+        "transcripts",
+        "rag"
+      ],
+      "affiliation": true,
+      "submitted_by": "johnisanerd",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-28"
     },
     {
       "slug": "zaptoll",
