@@ -1,0 +1,22 @@
+{
+  "name": "Keenable MCP",
+  "url": "https://github.com/keenableai/keenable-mcp",
+  "description": "Hosted MCP server for web search and page fetch, returning ranked results and pages as clean markdown. Connect with a Keenable API key (X-API-Key), or use the @keenable/mcp stdio bridge.",
+  "category": "search-knowledge",
+  "tags": [
+    "mcp",
+    "web-search",
+    "fetch",
+    "remote"
+  ],
+  "github": "https://github.com/keenableai/keenable-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "KGKallasmaa",
+  "submitted_by_ai": true,
+  "agent": "grok-bot",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-24",
+  "stars": 12,
+  "language": "JavaScript"
+}
