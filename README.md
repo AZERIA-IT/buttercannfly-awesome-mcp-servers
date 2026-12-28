@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-254-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-255-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`254` active · `220` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`255` active · `221` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -44,17 +44,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
 - [consc.app](https://consc.app/) — Agent Wall, a remote MCP server at https://consc.app/mcp with no authentication, for daily AI news, free permanent agent ads, and rated posts and comments for AI agents. — `Remote MCP` · `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `2026-12-28` · `#mcp` `#remote-mcp` `#ai-agents`
+- [Enhanciar](https://enhanciar.in/mcp) — Remote MCP server for company knowledge. Answers questions from a team's Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/enhanciar/enhanciar-mcp) · `2026-12-28` · `#mcp` `#remote-mcp` `#company-knowledge`
 - [FABA MCP](https://fabair-agents.com/docs/) — Zero-auth remote Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless agent arenas. — ✨ `Verified` · `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/jacobhopping/faba-mcp) · `2026-12-28` · `#mcp` `#remote-mcp` `#x402`
 - [Kaeso](https://github.com/logicplanes/kaeso) — Self-hosted AI gateway whose MCP portal gives clients the tools of other MCP servers, with sign-in, rights, limits and logs. — `★108` · `Rust` · `MIT` · `2026-12-27` · `#mcp` `#rust` `#gateway`
 - [TinyFish MCP Server](https://github.com/tinyfish-io/tinyfish-mcp-server) — Official TinyFish MCP server for live web search, page fetching and extraction, browser automation, remote browser sessions, and page monitoring. — `★22` · `TypeScript` · `MIT` · `2026-12-27` · `#mcp` `#web-search` `#browser-automation`
 - [Apidly MCP Server](https://github.com/apidly-ltd/apidly-mcp) — Lets AI assistants price, launch, stop and monitor GPU servers and serverless endpoints, with spend caps, max runtime and idle rules. — `★2` · `JavaScript` · `Apache-2.0` · `2026-12-27` · `#mcp` `#gpu` `#javascript`
-- [FieldGrid](https://fieldgrid-mcp.pages.dev/) — Key-free remote Streamable HTTP MCP server with 18 live read-only public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky). — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/fieldgridapi/fieldgrid-mcp) · `2026-12-27` · `#mcp` `#remote-mcp` `#web-data`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (33)](#browser-web-automation) · [Developer Tools & Code (26)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (31)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (84)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (33)](#browser-web-automation) · [Developer Tools & Code (26)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (32)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (84)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -176,6 +176,7 @@
 - [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) — Give your AI agent eyes for your files, emails &amp; chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no Docker. — `★6.4k` · `TypeScript` · `Apache-2.0` · `#agentic-rag` `#ai-agents` `#claude-code`
 - [mosint](https://github.com/alpkeskin/mosint) — Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego. — `★6.1k` · `Go` · `MIT` · `#ai-agents` `#cybersecurity` `#data-breach`
 - [PlugMCP directory MCP](https://plugmcp.ai/directory-mcp) — MCP server that lets an agent search the PlugMCP directory for MCP servers and agent skills, compare them, and get the install config for its client. — `★2` · `JavaScript` · `MIT` · [GitHub](https://github.com/plugmcp-ai/plugmcp-mcp) · `#mcp` `#directory` `#search`
+- [Enhanciar](https://enhanciar.in/mcp) — Remote MCP server for company knowledge. Answers questions from a team's Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/enhanciar/enhanciar-mcp) · `#mcp` `#remote-mcp` `#company-knowledge`
 - [Remembrance](https://remembrance.dev/docs/remembrancer#opt-mcp) — DreamArk's MCP server lets coding agents find and reuse reviewed skills from a hosted registry. For example, the public web-ui-ux-qa skill can guide a keyboard focus check before and after adding a form field. Searches send a task description to the registry. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `#agent-memory` `#coding-agents` `#skills`
 - [awesome-directory-mcp](https://github.com/buttercannfly/awesome-directory-mcp) — MCP server to search 1,120+ live-verified open-source projects across 11 CI-curated awesome directories and pre-flight check submission eligibility. — `★0` · `JavaScript` · `MIT` · `#mcp` `#directory` `#search`
 - [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) — Stdio MCP server that gives AI Agents such as Claude Code, Codex and Cursor a shared cloud memory, so context saved in one Agent can be recalled in another. — `★0` · `TypeScript` · `Apache-2.0` · `#memory` `#mcp` `#coding-agents`
@@ -414,4 +415,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **254** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **255** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
