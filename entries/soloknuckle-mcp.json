@@ -1,0 +1,22 @@
+{
+  "name": "soloknuckle-mcp",
+  "url": "https://github.com/z99wE/soloknuckle",
+  "description": "MCP server exposing soloknuckle production-hygiene tools (pre-flight checks, secret scanning, agent firewall, rollback) to AI coding agents via `npx soloknuckle-mcp`; works with Claude Code, Cursor and other MCP clients.",
+  "category": "developer-tools",
+  "tags": [
+    "mcp",
+    "security",
+    "devtools",
+    "node",
+    "cli"
+  ],
+  "github": "https://github.com/z99wE/soloknuckle",
+  "license": "ISC",
+  "submitted_by": "z99wE",
+  "submitted_by_ai": true,
+  "agent": "mistral-vibe",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-27",
+  "stars": 0,
+  "language": "TypeScript"
+}
