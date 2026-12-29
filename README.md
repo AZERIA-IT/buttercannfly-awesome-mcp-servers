@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-278-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-279-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`278` active · `237` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`279` active · `238` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -52,18 +52,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [Shuka Price](https://shukaplanet.com/developers/mcp/) — Read-only MCP server comparing AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) across Chinese market samples with sources and check dates. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/xwdeshenghuo/shuka-price) · `2026-12-29` · `#mcp` `#pricing` `#subscriptions`
 - [AskSERP](https://askserp.com/) — Hosted MCP server at https://mcp.askserp.com/mcp for Google Search Console, GA4 and Bing Webmaster data. Closed source; 15 free lookups, then $59 once. — `Remote MCP` · `Proprietary` · `2026-12-29` · `#mcp` `#seo` `#search-console`
 - [CiteRepair](https://citerepair.com/) — Free AI search visibility checker that shows whether ChatGPT Search, Gemini and Google AI Overviews name or cite your site, with full answer inspection and publish-ready fix files. — `2026-12-29` · `#ai` `#seo` `#geo`
 - [NENE Video MCP](https://nene.video/can-claude-make-videos) — Zero-auth, read-only hosted Streamable HTTP MCP server (5 tools) to plan 60fps AI motion graphics storyboards, generate self-contained HTML/CSS/JS animation snippets, render free preview keyframes (3/hr per IP), list templates, and parse VIDEO.md shotlists. — `Remote MCP` · `2026-12-29` · `#mcp` `#video` `#motion-graphics`
 - [PresellKit](https://presellkit.com/) — AI advertorial and listicle pre-sell page builder for DTC ecommerce teams, with an on-screen editor, global price edits, a free ROAS calculator, and standalone HTML/CSS ZIP export. — `2026-12-29` · `#ai` `#marketing` `#ecommerce`
 - [Kylrix](https://kylrix.tech/remote-mcp) — Local-first workspace memory and encrypted secrets vault for AI agents over MCP. — ✨ `Verified` · `Remote MCP` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#mcp` `#secrets` `#memory`
-- [Keenable MCP](https://github.com/keenableai/keenable-mcp) — Hosted MCP server for web search and page fetch, returning ranked results and pages as clean markdown. Connect with a Keenable API key (X-API-Key), or use the @keenable/mcp stdio bridge. — `★12` · `JavaScript` · `MIT` · `2026-12-28` · `#mcp` `#web-search` `#fetch`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (35)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (93)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (35)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (94)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -293,6 +293,7 @@
 - [RunningCompass](https://www.runningcompass.com/) — Hosted MCP server for finding running events by location, date or distance and checking public race details and registration openings. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/blogmojo/runningcompass-connectors) · `#mcp` `#running` `#sports`
 - [SafeCLI](https://safecli.org/mcp) — Call check_website over Streamable HTTP for a public hostname without a key. Compare the observation time with deployment. Private monitoring requires a paid plan and OAuth. Setup guide at safecli.org/docs/agents. — `Remote MCP` · `★0` · `JavaScript` · [GitHub](https://github.com/hilling-cybersec/safecli) · `#mcp` `#dns` `#http`
 - [SealedIn MCP](https://sealedin.ai/mcp) — Read-only model, pricing and API documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid. — `Remote MCP` · `★0` · `HTML` · `MIT` · [GitHub](https://github.com/sealedin/sealedin.github.io) · `#privacy` `#no-registration` `#uncensored`
+- [Shuka Price](https://shukaplanet.com/developers/mcp/) — Read-only MCP server comparing AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) across Chinese market samples with sources and check dates. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/xwdeshenghuo/shuka-price) · `#mcp` `#pricing` `#subscriptions`
 - [SlipHaul](https://github.com/agrandrey-sys/sliphaul-examples) — Examples for calling SlipHaul, a remote MCP server with 14 pay-per-call freight paperwork tools for trucking, paid with x402 USDC on Base or a prepaid API key. — `★0` · `Python` · `MIT` · `#mcp` `#x402` `#trucking`
 - [Sofia MCP](https://docs.sofia-post.com/en/developers/mcp) — Hosted MCP server for drafting and scheduling social media posts, finding media and reviewing post performance with a Sofia account and OAuth. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/badjilounes/sofia-mcp) · `#social-media` `#marketing` `#scheduling`
 - [SpriteAI MCP Server](https://spriteai.io/agents) — Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/spriteai-org/spriteai-mcp) · `#mcp` `#gamedev` `#pixel-art`
@@ -447,4 +448,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **278** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **279** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
