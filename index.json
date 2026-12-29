@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 288,
+  "entry_count": 289,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -6208,6 +6208,24 @@
       "submitted_by_ai": false,
       "added_at": "2026-12-22",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "moorhost",
+      "name": "MoorHost",
+      "url": "https://moorhost.com/mcp",
+      "description": "Remote MCP server of the MoorHost hosting platform: deploy apps, set variables, read logs, run SQL on PostgreSQL and manage domains. OAuth sign-in.",
+      "category": "cloud-devops",
+      "tags": [
+        "mcp",
+        "remote",
+        "oauth",
+        "hosting",
+        "deployment"
+      ],
+      "submitted_by": "AhmedAldakheel",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-29"
     },
     {
       "slug": "nene-video-mcp",
