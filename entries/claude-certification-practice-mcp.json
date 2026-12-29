@@ -1,0 +1,18 @@
+{
+  "name": "Claude Certification Practice MCP",
+  "url": "https://szymonpaluch.com/mcp",
+  "description": "Ask for an unofficial Claude practice question by topic, exclude questions you have seen and look up related articles. Szymon Paluch hosts the server without an API key.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "education",
+    "practice",
+    "claude",
+    "streamable-http"
+  ],
+  "affiliation": true,
+  "submitted_by": "hculap",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-29"
+}
