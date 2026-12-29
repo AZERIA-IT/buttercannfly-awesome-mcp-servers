@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 285,
+  "entry_count": 286,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -4562,6 +4562,29 @@
       "license": "MIT",
       "verified_badge": true,
       "badge_verified_at": "2026-12-27"
+    },
+    {
+      "slug": "eazyreader",
+      "name": "EazyReader",
+      "url": "https://eazyreader.ai/agents/setup",
+      "description": "Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote",
+        "markdown",
+        "reader"
+      ],
+      "github": "https://github.com/Chiadok/eazyreader",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "Chiadok",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-22",
+      "stars": 0,
+      "language": "Python"
     },
     {
       "slug": "edge-signals",
