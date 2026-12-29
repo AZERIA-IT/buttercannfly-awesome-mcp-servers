@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 284,
+  "entry_count": 285,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -4012,6 +4012,29 @@
       "stars": 1,
       "language": "TypeScript",
       "license": "MIT"
+    },
+    {
+      "slug": "clino-swiss-household-employment",
+      "name": "Clino: Swiss household employment",
+      "url": "https://clino.ch/en/mcp",
+      "description": "Remote, read-only MCP server for people who employ a cleaner, nanny or carer in Switzerland: minimum wage, employer cost, net wage, contract terms and registration rules for all 26 cantons, with official sources.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote",
+        "switzerland",
+        "payroll",
+        "legal"
+      ],
+      "github": "https://github.com/salvador-creator/clino-mcp",
+      "license": "CC-BY-4.0",
+      "affiliation": true,
+      "submitted_by": "salvador-creator",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-10-02",
+      "stars": 1
     },
     {
       "slug": "consc-app",

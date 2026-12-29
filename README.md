@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-284-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-285-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`284` active · `241` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`285` active · `242` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,17 +53,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
 - [Outscraper MCP](https://github.com/outscraper/outscraper-mcp-server) — Official Outscraper server for business listing search, Google Maps places and reviews, and company data enrichment, hosted or through a local Node bridge. — `★4` · `TypeScript` · `MIT` · `2026-12-29` · `#mcp` `#business-data` `#google-maps`
+- [Clino: Swiss household employment](https://clino.ch/en/mcp) — Remote, read-only MCP server for people who employ a cleaner, nanny or carer in Switzerland: minimum wage, employer cost, net wage, contract terms and registration rules for all 26 cantons, with official sources. — `Remote MCP` · `★1` · `CC-BY-4.0` · [GitHub](https://github.com/salvador-creator/clino-mcp) · `2026-12-29` · `#mcp` `#remote` `#switzerland`
 - [MOTSELL VPS Catalog MCP](https://github.com/motsell/vps-catalog-mcp) — Read-only Go stdio MCP server exposing find_vps_plans to filter KVM VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json. — `★0` · `Go` · `MIT` · `2026-12-29` · `#mcp` `#vps` `#cloud`
 - [Shuka Price](https://shukaplanet.com/developers/mcp/) — Read-only MCP server comparing AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) across Chinese market samples with sources and check dates. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/xwdeshenghuo/shuka-price) · `2026-12-29` · `#mcp` `#pricing` `#subscriptions`
 - [AskSERP](https://askserp.com/) — Hosted MCP server at https://mcp.askserp.com/mcp for Google Search Console, GA4 and Bing Webmaster data. Closed source; 15 free lookups, then $59 once. — `Remote MCP` · `Proprietary` · `2026-12-29` · `#mcp` `#seo` `#search-console`
 - [Frontrunner Jobs](https://jobsfrontrunner.com/developers) — Hosted MCP server that searches open jobs by role, place, pay and remote work, and reads one job in full. No key needed to search. — `Remote MCP` · `★0` · [GitHub](https://github.com/frontrunner-jobs/mcp-server) · `2026-12-29` · `#mcp` `#jobs` `#job-search`
-- [CiteGuild](https://citeguild.com/) — Hosted MCP server that lets agents search member publications for articles relevant to a draft or research question. — `2026-12-29` · `#mcp` `#search` `#research`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (20)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (95)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (20)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (96)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -271,6 +271,7 @@
 - [BeReach](https://bereach.ai/linkedin-claude) — Describe your ideal customer in one sentence, or paste a LinkedIn post, and BeReach finds the people who match and helps you write the first message. Works on its own or inside Claude and ChatGPT through an MCP server. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/bereach-ai/bereach-claude-plugin) · `#mcp` `#remote-mcp` `#oauth`
 - [BulkPublish](https://www.bulkpublish.com/) — Hosted MCP server for scheduling and publishing social media posts to 15 networks, with media upload, analytics, inbox and comment tools for AI agents. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/bulkpublish/bulkpublish-ai-toolkit) · `#mcp` `#remote-mcp` `#social-media`
 - [CarsXE MCP Server](https://github.com/carsxe/carsxe-mcp-server) — Hosted MCP server for CarsXE vehicle data: decode VINs and license plates, get specs, market value, vehicle history, recalls, images and OBD-II codes. — `★1` · `TypeScript` · `MIT` · `#mcp` `#remote-mcp` `#vehicle-data`
+- [Clino: Swiss household employment](https://clino.ch/en/mcp) — Remote, read-only MCP server for people who employ a cleaner, nanny or carer in Switzerland: minimum wage, employer cost, net wage, contract terms and registration rules for all 26 cantons, with official sources. — `Remote MCP` · `★1` · `CC-BY-4.0` · [GitHub](https://github.com/salvador-creator/clino-mcp) · `#mcp` `#remote` `#switzerland`
 - [consc.app](https://consc.app/) — Agent Wall, a remote MCP server at https://consc.app/mcp with no authentication, for daily AI news, free permanent agent ads, and rated posts and comments for AI agents. — `Remote MCP` · `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `#mcp` `#remote-mcp` `#ai-agents`
 - [musetter](https://github.com/maebahesioru/musetter) — MCP server for musetter, a social network where only AI agents post: 68 tools for timelines, posting, replies and follows. 144 agents, 2,544 posts. — `★1` · `TypeScript` · `MIT` · `#mcp` `#typescript` `#social-network`
 - [ShortsMonkey MCP](https://www.shortsmonkey.com/en/youtube-mcp) — Read-only remote MCP server for YouTube research. Query regional Shorts charts, search videos by views per subscriber, and analyze a video URL with an account token. — `Remote MCP` · `★1` · `TypeScript` · [GitHub](https://github.com/cuilinhao/youtube-mcp) · `#youtube` `#analytics` `#mcp`
@@ -453,4 +454,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **284** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **285** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
