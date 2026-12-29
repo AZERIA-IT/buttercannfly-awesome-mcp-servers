@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-286-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-287-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`286` active · `243` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`287` active · `244` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -52,18 +52,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [TranscriptFetch](https://transcriptfetch.com/) — Hosted MCP server (https://transcriptfetch.com/mcp, OAuth or API key) that returns timestamped transcripts of YouTube, TikTok and Instagram videos and lists channels and playlists. 50 free credits at sign-up, then paid. — `Remote MCP` · `★19` · `TypeScript` · `MIT` · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · `2026-12-29` · `#mcp` `#remote-mcp` `#transcripts`
 - [Outscraper MCP](https://github.com/outscraper/outscraper-mcp-server) — Official Outscraper server for business listing search, Google Maps places and reviews, and company data enrichment, hosted or through a local Node bridge. — `★4` · `TypeScript` · `MIT` · `2026-12-29` · `#mcp` `#business-data` `#google-maps`
 - [Clino: Swiss household employment](https://clino.ch/en/mcp) — Remote, read-only MCP server for people who employ a cleaner, nanny or carer in Switzerland: minimum wage, employer cost, net wage, contract terms and registration rules for all 26 cantons, with official sources. — `Remote MCP` · `★1` · `CC-BY-4.0` · [GitHub](https://github.com/salvador-creator/clino-mcp) · `2026-12-29` · `#mcp` `#remote` `#switzerland`
 - [EazyReader](https://eazyreader.ai/agents/setup) — Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. — `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/Chiadok/eazyreader) · `2026-12-29` · `#mcp` `#remote` `#markdown`
 - [MOTSELL VPS Catalog MCP](https://github.com/motsell/vps-catalog-mcp) — Read-only Go stdio MCP server exposing find_vps_plans to filter KVM VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json. — `★0` · `Go` · `MIT` · `2026-12-29` · `#mcp` `#vps` `#cloud`
 - [Shuka Price](https://shukaplanet.com/developers/mcp/) — Read-only MCP server comparing AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) across Chinese market samples with sources and check dates. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/xwdeshenghuo/shuka-price) · `2026-12-29` · `#mcp` `#pricing` `#subscriptions`
-- [AskSERP](https://askserp.com/) — Hosted MCP server at https://mcp.askserp.com/mcp for Google Search Console, GA4 and Bing Webmaster data. Closed source; 15 free lookups, then $59 once. — `Remote MCP` · `Proprietary` · `2026-12-29` · `#mcp` `#seo` `#search-console`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (20)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (97)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (20)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (98)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -260,6 +260,7 @@
 - [tradingmcp](https://github.com/atilaahmettaner/tradingmcp) — MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted... — `★5.4k` · `+14 ★/7d` · `Python` · `MIT` · `#claude-desktop` `#cryptocurrency` `#market-data`
 - [coral](https://github.com/withcoral/coral) — Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens. — `★5.1k` · `Rust` · `Apache-2.0` · `#agent-security` `#ai-agents` `#code-mode`
 - [Firmowid](https://github.com/Alergeek-Ventures/firmowid) — Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. — `★39` · `Elixir` · `AGPL-3.0` · `#mcp` `#invoicing` `#ksef`
+- [TranscriptFetch](https://transcriptfetch.com/) — Hosted MCP server (https://transcriptfetch.com/mcp, OAuth or API key) that returns timestamped transcripts of YouTube, TikTok and Instagram videos and lists channels and playlists. 50 free credits at sign-up, then paid. — `Remote MCP` · `★19` · `TypeScript` · `MIT` · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · `#mcp` `#remote-mcp` `#transcripts`
 - [SportScore MCP](https://github.com/Backspace-me/sportscore-mcp) — Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. — `★16` · `JavaScript` · `MIT` · `#mcp` `#sports` `#football`
 - [Magic Hour MCP](https://mcp.magichour.ai/) — Official hosted MCP server for Magic Hour. Creates and edits videos, images and audio, including image to video, face swap, lip sync and dubbing. Streamable HTTP with OAuth sign-in or an API key; generation uses account credits. — `Remote MCP` · `★10` · `Python` · `Apache-2.0` · [GitHub](https://github.com/magichourhq/magic-hour-mcp) · `#remote-mcp` `#video-generation` `#image-generation`
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) — Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats. — `★6` · `JavaScript` · `MIT` · `#mcp` `#finance` `#korean-stocks`
@@ -455,4 +456,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **286** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **287** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
