@@ -1,0 +1,20 @@
+{
+  "name": "Frontrunner Jobs",
+  "url": "https://jobsfrontrunner.com/developers",
+  "description": "Hosted MCP server that searches open jobs by role, place, pay and remote work, and reads one job in full. No key needed to search.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "jobs",
+    "job-search",
+    "remote"
+  ],
+  "github": "https://github.com/frontrunner-jobs/mcp-server",
+  "affiliation": true,
+  "submitted_by": "redmont",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-29",
+  "pushed_at": "2026-12-29",
+  "stars": 0
+}

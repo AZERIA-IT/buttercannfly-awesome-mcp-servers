@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 280,
+  "entry_count": 281,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -4660,6 +4660,27 @@
       "pushed_at": "2026-12-26",
       "stars": 0,
       "language": "JavaScript"
+    },
+    {
+      "slug": "frontrunner-jobs",
+      "name": "Frontrunner Jobs",
+      "url": "https://jobsfrontrunner.com/developers",
+      "description": "Hosted MCP server that searches open jobs by role, place, pay and remote work, and reads one job in full. No key needed to search.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "jobs",
+        "job-search",
+        "remote"
+      ],
+      "github": "https://github.com/frontrunner-jobs/mcp-server",
+      "affiliation": true,
+      "submitted_by": "redmont",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-29",
+      "stars": 0
     },
     {
       "slug": "grades-com-reviews-mcp",
