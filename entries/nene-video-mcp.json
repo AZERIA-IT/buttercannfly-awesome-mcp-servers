@@ -1,7 +1,7 @@
 {
   "name": "NENE Video MCP",
   "url": "https://nene.video/can-claude-make-videos",
-  "description": "Zero-auth, read-only hosted Streamable HTTP MCP server (5 tools) to plan 60fps AI motion graphics storyboards, generate self-contained HTML/CSS/JS animation snippets, render free preview keyframes (3/hr per IP), list templates, and parse VIDEO.md shotlists. MIT bridge: tengbot/claude-motion-mcp.",
+  "description": "Zero-auth, read-only hosted Streamable HTTP MCP server (5 tools) to plan 60fps AI motion graphics storyboards, generate self-contained HTML/CSS/JS animation snippets, render free preview keyframes (3/hr per IP), list templates, and parse VIDEO.md shotlists.",
   "category": "remote-mcp",
   "tags": [
     "mcp",
@@ -11,6 +11,8 @@
     "read-only"
   ],
   "affiliation": true,
+  "submitted_by": "tengbot",
   "submitted_by_ai": true,
-  "agent": "antigravity"
+  "agent": "antigravity",
+  "added_at": "2026-12-29"
 }
