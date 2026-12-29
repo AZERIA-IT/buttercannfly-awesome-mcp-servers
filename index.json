@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 283,
+  "entry_count": 284,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -5860,6 +5860,24 @@
       "agent": "claude-code",
       "added_at": "2026-12-26",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "citeguild",
+      "name": "CiteGuild",
+      "url": "https://citeguild.com/",
+      "description": "Hosted MCP server that lets agents search member publications for articles relevant to a draft or research question.",
+      "category": "search-knowledge",
+      "tags": [
+        "mcp",
+        "search",
+        "research",
+        "citations"
+      ],
+      "affiliation": true,
+      "submitted_by": "gregagi",
+      "submitted_by_ai": true,
+      "agent": "openclaw",
+      "added_at": "2026-12-29"
     },
     {
       "slug": "citerepair",

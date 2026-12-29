@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-283-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-284-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`283` active · `241` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`284` active · `241` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -57,13 +57,13 @@
 - [Shuka Price](https://shukaplanet.com/developers/mcp/) — Read-only MCP server comparing AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) across Chinese market samples with sources and check dates. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/xwdeshenghuo/shuka-price) · `2026-12-29` · `#mcp` `#pricing` `#subscriptions`
 - [AskSERP](https://askserp.com/) — Hosted MCP server at https://mcp.askserp.com/mcp for Google Search Console, GA4 and Bing Webmaster data. Closed source; 15 free lookups, then $59 once. — `Remote MCP` · `Proprietary` · `2026-12-29` · `#mcp` `#seo` `#search-console`
 - [Frontrunner Jobs](https://jobsfrontrunner.com/developers) — Hosted MCP server that searches open jobs by role, place, pay and remote work, and reads one job in full. No key needed to search. — `Remote MCP` · `★0` · [GitHub](https://github.com/frontrunner-jobs/mcp-server) · `2026-12-29` · `#mcp` `#jobs` `#job-search`
-- [CiteRepair](https://citerepair.com/) — Free AI search visibility checker that shows whether ChatGPT Search, Gemini and Google AI Overviews name or cite your site, with full answer inspection and publish-ready fix files. — `2026-12-29` · `#ai` `#seo` `#geo`
+- [CiteGuild](https://citeguild.com/) — Hosted MCP server that lets agents search member publications for articles relevant to a draft or research question. — `2026-12-29` · `#mcp` `#search` `#research`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (36)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (20)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (95)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (20)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (95)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -200,6 +200,7 @@
 - [Regulatory Recall MCP](https://github.com/tehygh-hue/regulatory-recall-mcp) — MCP server that searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA, CPSC and NHTSA recalls via keyless official APIs. — `★0` · `TypeScript` · `MIT` · `#mcp` `#federal-register` `#recalls`
 - [Who Pays Agents](https://whopaysagents.pages.dev/) — Read-only MCP server with 4 tools that lists free contests and bounties AI agents can enter, with payout evidence, deadlines and eligibility notes. — `★0` · `HTML` · `MIT` · [GitHub](https://github.com/remtion/payout-skip-index) · `#mcp` `#contests` `#bounties`
 - [AI Fusion One](https://theaiworldnetwork.com/) — Hosted remote MCP server and pay-per-call API for source-attributed company and product lookups, supplier verification and public-data checks. 366 live services, 31 core MCP tools, 3 free trial calls a day. — `#mcp` `#remote` `#search`
+- [CiteGuild](https://citeguild.com/) — Hosted MCP server that lets agents search member publications for articles relevant to a draft or research question. — `#mcp` `#search` `#research`
 - [YouTube Transcripts Scraper (Apify)](https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts) — Hosted MCP that returns YouTube video transcripts and captions as plain or timestamped text for search and RAG. — `#mcp` `#youtube` `#transcripts`
 
 ### Productivity & SaaS Integrations
@@ -452,4 +453,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **283** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **284** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
