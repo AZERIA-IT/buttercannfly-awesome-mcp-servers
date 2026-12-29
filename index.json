@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 282,
+  "entry_count": 283,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -4865,6 +4865,29 @@
       "pushed_at": "2026-12-25",
       "stars": 0,
       "language": "JavaScript"
+    },
+    {
+      "slug": "motsell-vps-catalog-mcp",
+      "name": "MOTSELL VPS Catalog MCP",
+      "url": "https://github.com/motsell/vps-catalog-mcp",
+      "description": "Read-only Go stdio MCP server exposing find_vps_plans to filter KVM VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json.",
+      "category": "cloud-devops",
+      "tags": [
+        "mcp",
+        "vps",
+        "cloud",
+        "go",
+        "catalog"
+      ],
+      "github": "https://github.com/motsell/vps-catalog-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "motsell",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-18",
+      "stars": 0,
+      "language": "Go"
     },
     {
       "slug": "musepedia",
