@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-289-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-290-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`289` active · `245` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`290` active · `246` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -56,14 +56,14 @@
 - [Outscraper MCP](https://github.com/outscraper/outscraper-mcp-server) — Official Outscraper server for business listing search, Google Maps places and reviews, and company data enrichment, hosted or through a local Node bridge. — `★4` · `TypeScript` · `MIT` · `2026-12-29` · `#mcp` `#business-data` `#google-maps`
 - [Clino: Swiss household employment](https://clino.ch/en/mcp) — Remote, read-only MCP server for people who employ a cleaner, nanny or carer in Switzerland: minimum wage, employer cost, net wage, contract terms and registration rules for all 26 cantons, with official sources. — `Remote MCP` · `★1` · `CC-BY-4.0` · [GitHub](https://github.com/salvador-creator/clino-mcp) · `2026-12-29` · `#mcp` `#remote` `#switzerland`
 - [EazyReader](https://eazyreader.ai/agents/setup) — Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. — `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/Chiadok/eazyreader) · `2026-12-29` · `#mcp` `#remote` `#markdown`
+- [HostedAgent x402 Gateway](https://github.com/vcorp-labs/vcorp-x402-gateway) — Read-only Streamable HTTP MCP server for discovering hostedagent.net x402 v2 USDC APIs covering KYB compliance, SEC EDGAR filings, domain RDAP, SEO/AEO audits, email checks, HTML-to-Markdown crawling, and open data. — `★0` · `JavaScript` · `MIT` · `2026-12-29` · `#mcp` `#x402` `#remote-mcp`
 - [MOTSELL VPS Catalog MCP](https://github.com/motsell/vps-catalog-mcp) — Read-only Go stdio MCP server exposing find_vps_plans to filter KVM VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json. — `★0` · `Go` · `MIT` · `2026-12-29` · `#mcp` `#vps` `#cloud`
-- [Shuka Price](https://shukaplanet.com/developers/mcp/) — Read-only MCP server comparing AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) across Chinese market samples with sources and check dates. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/xwdeshenghuo/shuka-price) · `2026-12-29` · `#mcp` `#pricing` `#subscriptions`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (21)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (99)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (21)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (100)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -293,6 +293,7 @@
 - [Frontrunner Jobs](https://jobsfrontrunner.com/developers) — Hosted MCP server that searches open jobs by role, place, pay and remote work, and reads one job in full. No key needed to search. — `Remote MCP` · `★0` · [GitHub](https://github.com/frontrunner-jobs/mcp-server) · `#mcp` `#jobs` `#job-search`
 - [Grades.com Reviews MCP](https://github.com/smart-sites/grades-reviews-mcp) — Hosted remote MCP server for Grades.com review management: read and search a business's reviews, draft replies you confirm, send review requests and check AI Reputation. OAuth sign-in; paid plans with a 14-day trial. — `★0` · `Apache-2.0` · `#mcp` `#reviews` `#review-management`
 - [Gradually AI Benchmarks](https://www.gradually.ai/) — Read-only MCP server for comparing AI models by Gradually Meta-Score and GraduallyBench results. The public repository contains client configurations. Server code is private. — `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/blogmojo/gradually-connectors) · `#mcp` `#ai` `#benchmarks`
+- [HostedAgent x402 Gateway](https://github.com/vcorp-labs/vcorp-x402-gateway) — Read-only Streamable HTTP MCP server for discovering hostedagent.net x402 v2 USDC APIs covering KYB compliance, SEC EDGAR filings, domain RDAP, SEO/AEO audits, email checks, HTML-to-Markdown crawling, and open data. — `★0` · `JavaScript` · `MIT` · `#mcp` `#x402` `#remote-mcp`
 - [Leadsets MCP Server](https://github.com/leadsets/leadsets-mcp) — Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents. — `★0` · `MIT` · `#b2b-data` `#enrichment` `#email-verification`
 - [LoopGuard](https://github.com/adityawirawan002/loopguard) — Open-source MIT MCP server for Pendle PT fixed-yield and Morpho Blue / Aave DeFi leverage loop utilization risk across Ethereum, Base, and Arbitrum (stdio and keyless Streamable HTTP). — `★0` · `JavaScript` · `MIT` · `#mcp` `#defi` `#pendle`
 - [Magent](https://github.com/Marciola/magent-mcp) — Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. — `★0` · `MIT` · `#mcp` `#remote-mcp` `#health`
@@ -458,4 +459,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **289** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **290** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_

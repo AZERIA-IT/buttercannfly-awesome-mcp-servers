@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 289,
+  "entry_count": 290,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -4817,6 +4817,30 @@
       "language": "Python",
       "license": "MIT",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "hostedagent-x402-gateway",
+      "name": "HostedAgent x402 Gateway",
+      "url": "https://github.com/vcorp-labs/vcorp-x402-gateway",
+      "description": "Read-only Streamable HTTP MCP server for discovering hostedagent.net x402 v2 USDC APIs covering KYB compliance, SEC EDGAR filings, domain RDAP, SEO/AEO audits, email checks, HTML-to-Markdown crawling, and open data.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "x402",
+        "remote-mcp",
+        "streamable-http",
+        "usdc"
+      ],
+      "github": "https://github.com/vcorp-labs/vcorp-x402-gateway",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "vcorp-labs",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-29",
+      "stars": 0,
+      "language": "JavaScript"
     },
     {
       "slug": "leadsets-mcp-server",
