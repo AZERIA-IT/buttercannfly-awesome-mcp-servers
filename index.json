@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 287,
+  "entry_count": 288,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -4382,6 +4382,26 @@
       "stars": 0,
       "language": "Python",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "altworthy",
+      "name": "Altworthy",
+      "url": "https://altworthy.com/agents",
+      "description": "Find alternatives to Big Tech apps and compare ownership, pricing and licensing with dated sources. Ten lookup tools work without an account. Submitting products or corrections and checking their status require OAuth.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "software-alternatives",
+        "research",
+        "streamable-http"
+      ],
+      "github": "https://github.com/robertkeus/altworthy-mcp",
+      "submitted_by": "robertkeus",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-29",
+      "stars": 0
     },
     {
       "slug": "apimaster-mcp",
