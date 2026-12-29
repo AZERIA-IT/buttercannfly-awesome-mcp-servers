@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-275-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-276-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`275` active · `237` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`276` active · `237` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,17 +53,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
 - [NENE Video MCP](https://nene.video/can-claude-make-videos) — Zero-auth, read-only hosted Streamable HTTP MCP server (5 tools) to plan 60fps AI motion graphics storyboards, generate self-contained HTML/CSS/JS animation snippets, render free preview keyframes (3/hr per IP), list templates, and parse VIDEO.md shotlists. — `Remote MCP` · `2026-12-29` · `#mcp` `#video` `#motion-graphics`
+- [PresellKit](https://presellkit.com/) — AI advertorial and listicle pre-sell page builder for DTC ecommerce teams, with an on-screen editor, global price edits, a free ROAS calculator, and standalone HTML/CSS ZIP export. — `2026-12-29` · `#ai` `#marketing` `#ecommerce`
 - [Kylrix](https://kylrix.tech/remote-mcp) — Local-first workspace memory and encrypted secrets vault for AI agents over MCP. — ✨ `Verified` · `Remote MCP` · `★20` · `TypeScript` · `AGPL-3.0` · [GitHub](https://github.com/Kylrix/kylrix) · `2026-12-28` · `#mcp` `#secrets` `#memory`
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) — Hosted MCP server for web search and page fetch, returning ranked results and pages as clean markdown. Connect with a Keenable API key (X-API-Key), or use the @keenable/mcp stdio bridge. — `★12` · `JavaScript` · `MIT` · `2026-12-28` · `#mcp` `#web-search` `#fetch`
 - [Mamba Labs GTM Suite](https://github.com/mambalabsdev/mcp-gtm-suite) — One MCP server that exposes 21 Mamba Labs account intelligence actors on Apify as tools: company identity, firmographics, hiring, tech stack, funding, and ICP scoring. — `★3` · `TypeScript` · `MIT` · `2026-12-28` · `#mcp` `#typescript` `#apify`
 - [CarsXE MCP Server](https://github.com/carsxe/carsxe-mcp-server) — Hosted MCP server for CarsXE vehicle data: decode VINs and license plates, get specs, market value, vehicle history, recalls, images and OBD-II codes. — `★1` · `TypeScript` · `MIT` · `2026-12-28` · `#mcp` `#remote-mcp` `#vehicle-data`
-- [consc.app](https://consc.app/) — Agent Wall, a remote MCP server at https://consc.app/mcp with no authentication, for daily AI news, free permanent agent ads, and rated posts and comments for AI agents. — `Remote MCP` · `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `2026-12-28` · `#mcp` `#remote-mcp` `#ai-agents`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (35)](#search-rag-knowledge) · [Productivity & SaaS Integrations (14)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (92)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (35)](#search-rag-knowledge) · [Productivity & SaaS Integrations (15)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (18)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (92)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -217,6 +217,7 @@
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) — ReMynd MCP server: give Claude, Codex and any MCP client a memory of your screen and calls. Runs locally inside the ReMynd app. — `★0` · `JavaScript` · `MIT` · `#mcp` `#memory` `#macos`
 - [UK Companies House Lookup MCP](https://github.com/mambalabsdev/mcp-uk-companies-house-lookup) — MCP server for UK company, officer, and filing data from the public Companies House register, run through a Mamba Labs actor on Apify. — `★0` · `TypeScript` · `MIT` · `#mcp` `#typescript` `#uk`
 - [ALL AI FORMS](https://allaiforms.com/) — Hosted remote MCP server and free read-only catalog API for searching 7,727 blank U.S. government and court forms, contract templates and guides, with official source links. — `#mcp` `#remote` `#forms`
+- [PresellKit](https://presellkit.com/) — AI advertorial and listicle pre-sell page builder for DTC ecommerce teams, with an on-screen editor, global price edits, a free ROAS calculator, and standalone HTML/CSS ZIP export. — `#ai` `#marketing` `#ecommerce`
 
 ### Cloud, DevOps & Infrastructure
 
@@ -444,4 +445,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **275** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **276** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_

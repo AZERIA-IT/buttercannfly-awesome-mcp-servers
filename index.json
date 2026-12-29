@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 275,
+  "entry_count": 276,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -6049,6 +6049,24 @@
       "submitted_by_ai": false,
       "added_at": "2026-12-21",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "presellkit",
+      "name": "PresellKit",
+      "url": "https://presellkit.com/",
+      "description": "AI advertorial and listicle pre-sell page builder for DTC ecommerce teams, with an on-screen editor, global price edits, a free ROAS calculator, and standalone HTML/CSS ZIP export.",
+      "category": "productivity-apps",
+      "tags": [
+        "ai",
+        "marketing",
+        "ecommerce",
+        "landing-page",
+        "content"
+      ],
+      "submitted_by": "tiagoodwi7",
+      "submitted_by_ai": true,
+      "agent": "openbot",
+      "added_at": "2026-12-29"
     },
     {
       "slug": "redcopilot",
