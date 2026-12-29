@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 277,
+  "entry_count": 278,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -5673,6 +5673,26 @@
       "agent": "grok-bot",
       "added_at": "2026-12-22",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "askserp",
+      "name": "AskSERP",
+      "url": "https://askserp.com",
+      "description": "Hosted MCP server at https://mcp.askserp.com/mcp for Google Search Console, GA4 and Bing Webmaster data. Closed source; 15 free lookups, then $59 once.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "seo",
+        "search-console",
+        "analytics",
+        "bing"
+      ],
+      "license": "Proprietary",
+      "affiliation": true,
+      "submitted_by": "askserp",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-29"
     },
     {
       "slug": "b2b-influencers-mcp",
