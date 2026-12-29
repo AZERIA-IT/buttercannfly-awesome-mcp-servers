@@ -1,0 +1,21 @@
+{
+  "name": "Outscraper MCP",
+  "url": "https://github.com/outscraper/outscraper-mcp-server",
+  "description": "Official Outscraper server for business listing search, Google Maps places and reviews, and company data enrichment, hosted or through a local Node bridge.",
+  "category": "search-knowledge",
+  "tags": [
+    "mcp",
+    "business-data",
+    "google-maps",
+    "enrichment"
+  ],
+  "github": "https://github.com/outscraper/outscraper-mcp-server",
+  "license": "MIT",
+  "submitted_by": "norynta-admin",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-29",
+  "pushed_at": "2026-12-29",
+  "stars": 4,
+  "language": "TypeScript"
+}
