@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-291-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-292-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`291` active · `246` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`292` active · `246` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,18 +53,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [Depot](https://depot.dev/docs/mcp) — Remote MCP server for Depot: investigate failed builds, inspect CI runs, compare usage and search the docs. OAuth sign-in, needs a Depot account. — `Remote MCP` · `2026-12-30` · `#mcp` `#remote` `#ci`
 - [TranscriptFetch](https://transcriptfetch.com/) — Hosted MCP server (https://transcriptfetch.com/mcp, OAuth or API key) that returns timestamped transcripts of YouTube, TikTok and Instagram videos and lists channels and playlists. 50 free credits at sign-up, then paid. — `Remote MCP` · `★19` · `TypeScript` · `MIT` · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · `2026-12-29` · `#mcp` `#remote-mcp` `#transcripts`
 - [Outscraper MCP](https://github.com/outscraper/outscraper-mcp-server) — Official Outscraper server for business listing search, Google Maps places and reviews, and company data enrichment, hosted or through a local Node bridge. — `★4` · `TypeScript` · `MIT` · `2026-12-29` · `#mcp` `#business-data` `#google-maps`
 - [Clino: Swiss household employment](https://clino.ch/en/mcp) — Remote, read-only MCP server for people who employ a cleaner, nanny or carer in Switzerland: minimum wage, employer cost, net wage, contract terms and registration rules for all 26 cantons, with official sources. — `Remote MCP` · `★1` · `CC-BY-4.0` · [GitHub](https://github.com/salvador-creator/clino-mcp) · `2026-12-29` · `#mcp` `#remote` `#switzerland`
 - [EazyReader](https://eazyreader.ai/agents/setup) — Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. — `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/Chiadok/eazyreader) · `2026-12-29` · `#mcp` `#remote` `#markdown`
 - [HostedAgent x402 Gateway](https://github.com/vcorp-labs/vcorp-x402-gateway) — Read-only Streamable HTTP MCP server for discovering hostedagent.net x402 v2 USDC APIs covering KYB compliance, SEC EDGAR filings, domain RDAP, SEO/AEO audits, email checks, HTML-to-Markdown crawling, and open data. — ✨ `Verified` · `★0` · `JavaScript` · `MIT` · `2026-12-29` · `#mcp` `#x402` `#remote-mcp`
-- [MOTSELL VPS Catalog MCP](https://github.com/motsell/vps-catalog-mcp) — Read-only Go stdio MCP server exposing find_vps_plans to filter KVM VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json. — `★0` · `Go` · `MIT` · `2026-12-29` · `#mcp` `#vps` `#cloud`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (21)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (101)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (101)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -244,6 +244,7 @@
 - [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — Test RouterOS firewall rules against an offline export, compare configuration snapshots and manage MikroTik routers over SSH from an MCP client. — `★40` · `TypeScript` · `MIT` · `#mikrotik` `#routeros` `#network-automation`
 - [Apidly MCP Server](https://github.com/apidly-ltd/apidly-mcp) — Lets AI assistants price, launch, stop and monitor GPU servers and serverless endpoints, with spend caps, max runtime and idle rules. — `★2` · `JavaScript` · `Apache-2.0` · `#mcp` `#gpu` `#javascript`
 - [MOTSELL VPS Catalog MCP](https://github.com/motsell/vps-catalog-mcp) — Read-only Go stdio MCP server exposing find_vps_plans to filter KVM VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json. — `★0` · `Go` · `MIT` · `#mcp` `#vps` `#cloud`
+- [Depot](https://depot.dev/docs/mcp) — Remote MCP server for Depot: investigate failed builds, inspect CI runs, compare usage and search the docs. OAuth sign-in, needs a Depot account. — `Remote MCP` · `#mcp` `#remote` `#ci`
 - [MoorHost](https://moorhost.com/mcp) — Remote MCP server of the MoorHost hosting platform: deploy apps, set variables, read logs, run SQL on PostgreSQL and manage domains. OAuth sign-in. — `Remote MCP` · `#mcp` `#remote` `#oauth`
 - [Zipline](https://zipline.fast/docs/mcp) — Hosted Streamable HTTP MCP server (https://zipline.fast/mcp, GitHub OAuth) for listing GitHub Actions runs on Zipline runners, reading job logs, and rerunning or cancelling jobs. Needs a Zipline account. — `Remote MCP` · `#mcp` `#remote-mcp` `#github-actions`
 
@@ -461,4 +462,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **291** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **292** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_
