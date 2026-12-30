@@ -1,0 +1,20 @@
+{
+  "name": "Link in Seconds MCP",
+  "url": "https://linkinseconds.com/docs/mcp",
+  "description": "Hosted MCP server for sharing audio, video and PDFs as browser links, grouping files into albums and checking view counts.",
+  "category": "remote-mcp",
+  "tags": [
+    "file-sharing",
+    "audio",
+    "video",
+    "pdf"
+  ],
+  "github": "https://github.com/sunnyRK/linkinseconds-mcp",
+  "affiliation": true,
+  "submitted_by": "sunnyRK",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-30",
+  "pushed_at": "2026-12-18",
+  "stars": 0
+}
